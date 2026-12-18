@@ -25,3 +25,11 @@ management:
     web:
       exposure:
         include: health
+keycloak:
+  public-url: ${KEYCLOAK_PUBLIC_URL:http://localhost:8080}
+springdoc:
+  swagger-ui:
+    oauth2-redirect-url: ${BACKEND_PUBLIC_URL:http://localhost:8081}/swagger-ui/oauth2-redirect.html
+    oauth:
+      client-id: tickethub-front
+      use-pkce-with-authorization-code-grant: true
