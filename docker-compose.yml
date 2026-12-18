@@ -41,5 +41,13 @@ services:
       - "8025:8025"
       - "1025:1025"
 
+  adminer:
+    image: adminer
+    profiles: ["tools"]
+    ports:
+      - "8082:8080"
+    depends_on:
+      - postgres
+
 volumes:
   pgdata:
