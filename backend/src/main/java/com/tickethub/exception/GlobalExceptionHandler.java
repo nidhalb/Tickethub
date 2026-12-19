@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
 import org.springframework.web.method.annotation.MethodArgumentTypeMismatchException;
 import org.springframework.web.server.ResponseStatusException;
 import org.springframework.data.mapping.PropertyReferenceException;
-
+import org.springframework.dao.OptimisticLockingFailureException;
 import jakarta.servlet.http.HttpServletRequest;
 
 @RestControllerAdvice
@@ -44,6 +44,11 @@ public class GlobalExceptionHandler {
     @ExceptionHandler({HttpMessageNotReadableException.class, MethodArgumentTypeMismatchException.class,PropertyReferenceException.class})
     public ResponseEntity<ApiError> handleBadRequest(Exception e, HttpServletRequest request) {
         return build(400, "Invalid request", request);
+    }
+
+    @ExceptionHandler(OptimisticLockingFailureException.class)
+    public ResponseEntity<ApiError> handleConflict(OptimisticLockingFailureException e, HttpServletRequest request) {
+        return build(409, "This ticket was changed by someone else, please reload it", request);
     }
 
     @ExceptionHandler(Exception.class)
