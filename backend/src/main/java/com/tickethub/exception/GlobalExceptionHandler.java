@@ -11,6 +11,7 @@ import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 import org.springframework.web.method.annotation.MethodArgumentTypeMismatchException;
 import org.springframework.web.server.ResponseStatusException;
+import org.springframework.data.mapping.PropertyReferenceException;
 
 import jakarta.servlet.http.HttpServletRequest;
 
@@ -40,7 +41,7 @@ public class GlobalExceptionHandler {
         return build(400, error.getField() + ": " + error.getDefaultMessage(), request);
     }
 
-    @ExceptionHandler({HttpMessageNotReadableException.class, MethodArgumentTypeMismatchException.class})
+    @ExceptionHandler({HttpMessageNotReadableException.class, MethodArgumentTypeMismatchException.class,PropertyReferenceException.class})
     public ResponseEntity<ApiError> handleBadRequest(Exception e, HttpServletRequest request) {
         return build(400, "Invalid request", request);
     }
