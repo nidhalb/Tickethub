@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:tc:postgresql:17:///tickethub
+    username: test
+    password: test
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          jwk-set-uri: http://localhost:8080/realms/tickethub/protocol/openid-connect/certs
+keycloak:
+  admin-client-secret: test-secret

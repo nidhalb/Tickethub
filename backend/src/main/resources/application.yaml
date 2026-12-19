@@ -27,6 +27,10 @@ management:
         include: health
 keycloak:
   public-url: ${KEYCLOAK_PUBLIC_URL:http://localhost:8080}
+  server-url: ${KEYCLOAK_SERVER_URL:http://localhost:8080}
+  realm: tickethub
+  admin-client-id: tickethub-admin
+  admin-client-secret: ${KEYCLOAK_ADMIN_CLIENT_SECRET:}
 springdoc:
   swagger-ui:
     oauth2-redirect-url: ${BACKEND_PUBLIC_URL:http://localhost:8081}/swagger-ui/oauth2-redirect.html
