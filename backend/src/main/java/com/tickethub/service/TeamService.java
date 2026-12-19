@@ -1,5 +1,6 @@
 package com.tickethub.service;
 
+import java.time.Instant;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -16,6 +17,7 @@ import com.tickethub.dto.AgentTicketCountDto;
 import com.tickethub.dto.TeamDetailDto;
 import com.tickethub.dto.TeamListItemDto;
 import com.tickethub.dto.TeamMemberDto;
+import com.tickethub.dto.TeamRequest;
 import com.tickethub.dto.UserSummaryDto;
 import com.tickethub.entity.AppRole;
 import com.tickethub.entity.Team;
@@ -61,9 +63,7 @@ public class TeamService {
 
     public TeamDetailDto getTeam(Long id) {
         checkCanSeeTeam(id);
-
-        Team team = teamRepository.findByIdAndDeletedAtIsNull(id)
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Team not found"));
+        Team team = findTeam(id);
 
         List<User> users = userRepository.findByTeamIdAndDeletedAtIsNull(id);
 
@@ -88,6 +88,91 @@ public class TeamService {
                 toSummary(team.getTeamAdmin()), team.getCreatedAt(), members, ticketsByStatus, ticketsByAgent);
     }
 
+    @Transactional
+    public TeamDetailDto createTeam(TeamRequest request) {
+        checkIsSuperUser();
+        checkNameIsFree(request.name(), null);
+
+        if (request.teamAdminId() != null) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST,
+                    "A new team has no members yet: add members first, then choose the Team Admin");
+        }
+
+        Team team = new Team();
+        team.setName(request.name().trim());
+        team.setDescription(request.description());
+        teamRepository.save(team);
+
+        return getTeam(team.getId());
+    }
+
+    @Transactional
+    public TeamDetailDto updateTeam(Long id, TeamRequest request) {
+        checkCanSeeTeam(id);
+        Team team = findTeam(id);
+        checkNameIsFree(request.name(), id);
+
+        team.setName(request.name().trim());
+        team.setDescription(request.description());
+
+        if (request.teamAdminId() != null && !request.teamAdminId().equals(currentAdminId(team))) {
+            checkIsSuperUser();
+            team.setTeamAdmin(findActiveMember(id, request.teamAdminId()));
+        }
+
+        return getTeam(id);
+    }
+
+    @Transactional
+    public void deleteTeam(Long id) {
+        checkIsSuperUser();
+        Team team = findTeam(id);
+
+        if (ticketRepository.existsByTeamIdAndDeletedAtIsNull(id)) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "Team still has tickets");
+        }
+        if (userRepository.countByTeamIdAndActiveTrueAndDeletedAtIsNull(id) > 0) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "Team still has active members");
+        }
+
+        team.setDeletedAt(Instant.now());
+    }
+
+    private Team findTeam(Long id) {
+        return teamRepository.findByIdAndDeletedAtIsNull(id)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Team not found"));
+    }
+
+    private User findActiveMember(Long teamId, Long userId) {
+        User user = userRepository.findByIdAndDeletedAtIsNull(userId)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "User not found"));
+
+        boolean isActiveMember = user.isActive()
+                && user.getTeam() != null
+                && user.getTeam().getId().equals(teamId);
+        if (!isActiveMember) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST,
+                    "The Team Admin must be an active member of the team");
+        }
+        return user;
+    }
+
+    private void checkNameIsFree(String name, Long teamId) {
+        String trimmed = name.trim();
+        boolean taken = teamId == null
+                ? teamRepository.existsByNameIgnoreCaseAndDeletedAtIsNull(trimmed)
+                : teamRepository.existsByNameIgnoreCaseAndDeletedAtIsNullAndIdNot(trimmed, teamId);
+        if (taken) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "A team with this name already exists");
+        }
+    }
+
+    private void checkIsSuperUser() {
+        if (!currentUserService.hasRole(CurrentUserService.SUPER_USER)) {
+            throw new ResponseStatusException(HttpStatus.FORBIDDEN, "Only the super user can do this");
+        }
+    }
+
     private void checkCanSeeTeam(Long teamId) {
         if (currentUserService.hasRole(CurrentUserService.SUPER_USER)) {
             return;
@@ -99,6 +184,10 @@ public class TeamService {
             }
         }
         throw new ResponseStatusException(HttpStatus.FORBIDDEN, "You cannot access team " + teamId);
+    }
+
+    private Long currentAdminId(Team team) {
+        return team.getTeamAdmin() == null ? null : team.getTeamAdmin().getId();
     }
 
     private TeamListItemDto toListItem(Team team) {

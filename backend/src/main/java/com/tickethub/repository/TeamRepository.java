@@ -17,4 +17,6 @@ public interface TeamRepository extends JpaRepository<Team, Long> {
     Page<Team> findByIdAndDeletedAtIsNullAndNameContainingIgnoreCase(Long id, String name, Pageable pageable);
 
     boolean existsByNameIgnoreCaseAndDeletedAtIsNull(String name);
+
+    boolean existsByNameIgnoreCaseAndDeletedAtIsNullAndIdNot(String name, Long id);
 }
