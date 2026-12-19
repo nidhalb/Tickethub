@@ -69,6 +69,14 @@ public class KeycloakAdminService {
         }
     }
 
+    public void updateName(String userId, String firstName, String lastName) {
+        updateUser(userId, Map.of("firstName", firstName, "lastName", lastName));
+    }
+
+    public void disableUser(String userId) {
+        updateUser(userId, Map.of("enabled", false));
+    }
+
     public void setAppRole(String userId, String roleName) {
         try {
             List<Map<String, Object>> oldRoles = getUserRealmRoles(userId).stream()
@@ -120,6 +128,20 @@ public class KeycloakAdminService {
         }
     }
 
+    public boolean hasDeletePermission(String userId) {
+        try {
+            List<Map<String, Object>> roles = restClient.get()
+                    .uri("/admin/realms/{realm}/users/{id}/role-mappings/clients/{client}/composite",
+                            realm, userId, getApiClientUuid())
+                    .headers(h -> h.setBearerAuth(getToken()))
+                    .retrieve()
+                    .body(new ParameterizedTypeReference<>() {});
+            return roles.stream().anyMatch(role -> DELETE_PERMISSION.equals(role.get("name")));
+        } catch (RestClientException e) {
+            throw keycloakError(e);
+        }
+    }
+
     public void sendSetPasswordEmail(String userId) {
         try {
             restClient.put()
@@ -142,6 +164,19 @@ public class KeycloakAdminService {
                     .toBodilessEntity();
         } catch (RestClientException e) {
             log.error("Could not delete Keycloak user {}: {}", userId, e.getMessage());
+        }
+    }
+
+    private void updateUser(String userId, Map<String, Object> changes) {
+        try {
+            restClient.put()
+                    .uri("/admin/realms/{realm}/users/{id}", realm, userId)
+                    .headers(h -> h.setBearerAuth(getToken()))
+                    .body(changes)
+                    .retrieve()
+                    .toBodilessEntity();
+        } catch (RestClientException e) {
+            throw keycloakError(e);
         }
     }
 
