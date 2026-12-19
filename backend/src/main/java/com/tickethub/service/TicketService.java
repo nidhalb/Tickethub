@@ -1,5 +1,7 @@
 package com.tickethub.service;
 
+import java.time.Instant;
+
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.domain.Specification;
@@ -163,6 +165,16 @@ public class TicketService {
         ticket.setAssignee(agent);
         ticketRepository.saveAndFlush(ticket);
         return toDto(ticket);
+    }
+
+    @Transactional
+    public void deleteTicket(Long id) {
+        if (!currentUserService.hasPermission("tickets.delete")) {
+            throw new ResponseStatusException(HttpStatus.FORBIDDEN, "You need the tickets.delete permission");
+        }
+        Ticket ticket = findTicketInScope(id);
+        ticket.setDeletedAt(Instant.now());
+        ticketRepository.saveAndFlush(ticket);
     }
 
     private Ticket findTicketInScope(Long id) {
