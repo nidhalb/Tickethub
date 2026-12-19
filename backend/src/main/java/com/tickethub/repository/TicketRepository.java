@@ -17,4 +17,12 @@ public interface TicketRepository extends JpaRepository<Ticket, Long>, JpaSpecif
     long countByTeamIdAndStatusAndDeletedAtIsNull(Long teamId, TicketStatus status);
 
     long countByTeamIdAndAssigneeIdAndDeletedAtIsNull(Long teamId, Long assigneeId);
+
+    long countByDeletedAtIsNull();
+
+    long countByStatusAndDeletedAtIsNull(TicketStatus status);
+
+    long countByTeamIdAndDeletedAtIsNull(Long teamId);
+
+    long countByAssigneeIdAndStatusAndDeletedAtIsNull(Long assigneeId, TicketStatus status);
 }

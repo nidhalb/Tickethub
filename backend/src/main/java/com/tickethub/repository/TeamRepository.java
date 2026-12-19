@@ -1,5 +1,6 @@
 package com.tickethub.repository;
 
+import java.util.List;
 import java.util.Optional;
 
 import org.springframework.data.domain.Page;
@@ -19,4 +20,6 @@ public interface TeamRepository extends JpaRepository<Team, Long> {
     boolean existsByNameIgnoreCaseAndDeletedAtIsNull(String name);
 
     boolean existsByNameIgnoreCaseAndDeletedAtIsNullAndIdNot(String name, Long id);
+
+    List<Team> findByDeletedAtIsNullOrderByName();
 }

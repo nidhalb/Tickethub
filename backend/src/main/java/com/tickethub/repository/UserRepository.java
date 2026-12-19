@@ -7,6 +7,7 @@ import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;
 
+import com.tickethub.entity.AppRole;
 import com.tickethub.entity.User;
 
 public interface UserRepository extends JpaRepository<User, Long> {
@@ -24,4 +25,6 @@ public interface UserRepository extends JpaRepository<User, Long> {
     long countByTeamIdAndActiveTrueAndDeletedAtIsNull(Long teamId);
 
     boolean existsByEmailIgnoreCaseAndDeletedAtIsNull(String email);
+
+    List<User> findByAppRoleAndActiveTrueAndDeletedAtIsNullOrderByName(AppRole appRole);
 }
