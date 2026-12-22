@@ -3,9 +3,11 @@ import { user } from './user'
 import DashboardView from './views/DashboardView.vue'
 import ProfileView from './views/ProfileView.vue'
 import ForbiddenView from './views/ForbiddenView.vue'
+import TicketsView from './views/TicketsView.vue'
 
 const routes = [
   { path: '/', component: DashboardView },
+  { path: '/tickets', component: TicketsView },
   { path: '/profile', component: ProfileView },
   { path: '/forbidden', component: ForbiddenView },
   { path: '/:pathMatch(.*)*', redirect: '/' }

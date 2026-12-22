@@ -154,3 +154,58 @@ th, td {
     font-size: 0.85em;
   }
 }
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+input, textarea, select {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font: inherit;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filters input, .filters select {
+  width: auto;
+  flex: 1 1 150px;
+  margin: 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+td select {
+  width: auto;
+  margin: 0;
+}
+
+.actions {
+  white-space: nowrap;
+}
+
+.danger {
+  border-color: #b91c1c;
+  color: #b91c1c;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+form button {
+  margin-right: 8px;
+}
