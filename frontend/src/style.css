@@ -209,3 +209,8 @@ td select {
 form button {
   margin-right: 8px;
 }
+
+.checkbox input {
+  display: inline;
+  width: auto;
+}
