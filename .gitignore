@@ -4,3 +4,7 @@ target/
 __pycache__/
 node_modules/
 frontend/dist/
+ml/.venv/
+ml/model/
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,801 @@
+title,description,priority
+Mot de passe expiré,Un collègue m'a dépanné en attendant. Un collègue m'a dépanné en attendant. Mon numéro de poste est le 391.,NORMAL
+Perte de données sur le serveur,Toute l'équipe commercial est bloquée depuis lundi. Toutes les données de la journée semblent perdues. Voir la capture jointe.,CRITICAL
+Imprimante du service en panne,Plusieurs collègues du service direction sont concernés. Plus personne ne peut travailler. Je suis au bureau 179.,HIGH
+Imprimante qui bourre,Un collègue m'a dépanné en attendant. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,NORMAL
+Suggestion d'amélioration pour l'intranet,Quand vous aurez le temps. À prévoir pour le mois prochain si possible. Je suis au bureau 366.,LOW
+Connexion Wi-Fi coupée dans le service,Je ne peux plus travailler à distance. Je ne peux plus travailler à distance. Merci de me tenir informé.,HIGH
+Commandes bloquées dans le logiciel RH,Le service commercial ne peut plus imprimer. Le service RH ne peut plus imprimer. Merci de me tenir informé.,HIGH
+Erreur sur le logiciel RH,Nous ne pouvons plus valider les commandes depuis deux jours. Je peux continuer à travailler mais c'est gênant. Mon numéro de poste est le 152.,HIGH
+Accès refusé au dossier partagé,Le service support ne peut plus imprimer. Le problème touche toute l'équipe RH. Merci d'avance.,HIGH
+Mise à jour Windows en échec,Un collègue m'a dépanné en attendant. Nous ne pouvons plus valider les commandes depuis une heure. Voir la capture jointe.,NORMAL
+Impossible d'envoyer des mails,Nous ne pouvons plus valider les commandes depuis ce matin. Le message d'erreur apparaît au démarrage.,HIGH
+Logiciel à installer,Cela arrive de temps en temps depuis deux jours. Le problème ne concerne que mon poste. Merci d'avance.,NORMAL
+Mise à jour Windows en échec,Le problème ne concerne que mon poste. Un collègue m'a dépanné en attendant. Mon numéro de poste est le 259.,NORMAL
+Imprimante qui bourre,Je peux continuer à travailler mais c'est gênant. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,NORMAL
+Demande de nouveau clavier,Quand vous aurez le temps. Ce serait plus confortable pour travailler.,LOW
+VPN ne fonctionne plus,C'est bloquant pour la clôture de demain. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,HIGH
+Licence expirée sur le site client,Le service RH ne peut plus imprimer. Je ne peux plus travailler à distance. Voir la capture jointe.,HIGH
+Demande de nouveau clavier,Aucun impact sur mon travail. Aucun impact sur mon travail. Merci de me tenir informé.,LOW
+Webcam non détectée,J'ai redémarré mais rien ne change. Le problème ne concerne que mon poste. Voir la capture jointe.,NORMAL
+Outlook très lent,Le problème ne concerne que mon poste. Cela arrive de temps en temps depuis ce matin. Je suis au bureau 265.,NORMAL
+Problème de synchronisation du calendrier,Je peux continuer à travailler mais c'est gênant. Le message d'erreur apparaît au démarrage. Voir la capture jointe.,LOW
+Demande de formation sur la messagerie,À prévoir pour le mois prochain si possible. Aucun impact sur mon travail. Je suis au bureau 420.,LOW
+Ajouter un raccourci sur le bureau,À prévoir pour le mois prochain si possible. Quand vous aurez le temps. Mon numéro de poste est le 229.,LOW
+Suggestion d'amélioration pour la paie,À prévoir pour le mois prochain si possible. À prévoir pour le mois prochain si possible. Je suis au bureau 218.,LOW
+Ajouter un raccourci sur le bureau,Ce n'est pas urgent. Ce n'est pas urgent.,LOW
+Question sur la messagerie,Aucun impact sur mon travail. Juste une petite remarque. Merci d'avance.,LOW
+Problème d'affichage sur l'intranet,Un collègue m'a dépanné en attendant. Ce serait plus confortable pour travailler. Merci d'avance.,NORMAL
+Outlook très lent,J'ai redémarré mais rien ne change. Le message d'erreur apparaît au démarrage. Voir la capture jointe.,NORMAL
+Problème d'affichage sur la comptabilité,Le message d'erreur apparaît au démarrage. Un collègue m'a dépanné en attendant. Voir la capture jointe.,NORMAL
+Connexion Wi-Fi coupée dans le service,Nous ne pouvons plus valider les commandes depuis une heure. Le problème touche toute l'équipe logistique. Merci de me tenir informé.,HIGH
+Panne générale du réseau,Plus personne ne peut travailler. Plus personne ne peut travailler.,CRITICAL
+Faute d'orthographe sur l'intranet,À prévoir pour le mois prochain si possible. J'ai redémarré mais rien ne change. Voir la capture jointe.,LOW
+Suggestion d'amélioration pour le logiciel RH,Juste une petite remarque. Aucun impact sur mon travail. Je suis au bureau 247.,LOW
+Problème d'affichage sur le logiciel RH,J'ai redémarré mais rien ne change. Je peux continuer à travailler mais c'est gênant. Merci de me tenir informé.,NORMAL
+Mise à jour Windows en échec,Un collègue m'a dépanné en attendant. Le message d'erreur apparaît au démarrage. Voir la capture jointe.,NORMAL
+Demande de formation sur la comptabilité,Ce serait plus confortable pour travailler. Juste une petite remarque. Voir la capture jointe.,LOW
+Outlook très lent,Le problème ne concerne que mon poste. Cela arrive de temps en temps depuis lundi. Je suis au bureau 118.,NORMAL
+Licence expirée sur l'ERP,Je ne peux plus travailler à distance. Cela arrive de temps en temps depuis ce matin. Mon numéro de poste est le 259.,HIGH
+Outlook très lent,Le message d'erreur apparaît au démarrage. Quand vous aurez le temps. Voir la capture jointe.,NORMAL
+Ordinateur lent au démarrage,Je peux continuer à travailler mais c'est gênant. Ce n'est pas urgent. Voir la capture jointe.,NORMAL
+Outlook très lent,Le problème ne concerne que mon poste. J'ai redémarré mais rien ne change. Je suis au bureau 446.,LOW
+la paie complètement arrêté,Aucun utilisateur ne peut se connecter à l'intranet. Des fichiers ont été chiffrés sur plusieurs postes. Merci d'avance.,CRITICAL
+Question sur la comptabilité,Juste une petite remarque. Ce n'est pas urgent. Mon numéro de poste est le 123.,LOW
+Ordinateur lent au démarrage,Cela arrive de temps en temps depuis lundi. J'ai redémarré mais rien ne change. Mon numéro de poste est le 321.,NORMAL
+Webcam non détectée,Le message d'erreur apparaît au démarrage. J'ai redémarré mais rien ne change. Merci de me tenir informé.,NORMAL
+Erreur sur le logiciel RH,Plusieurs collègues du service commercial sont concernés. C'est bloquant pour la clôture de demain.,NORMAL
+Commandes bloquées dans la comptabilité,Le service commercial ne peut plus imprimer. C'est bloquant pour la clôture de demain. Je suis au bureau 269.,HIGH
+Ajouter un raccourci sur le bureau,À prévoir pour le mois prochain si possible. Aucun impact sur mon travail. Merci d'avance.,LOW
+Erreur sur la messagerie,Le problème touche toute l'équipe commercial. C'est bloquant pour la clôture de demain. Merci de me tenir informé.,HIGH
+Mise à jour Windows en échec,Le problème ne concerne que mon poste. Le problème ne concerne que mon poste. Je suis au bureau 187.,HIGH
+Impossible d'envoyer des mails,Plusieurs collègues du service commercial sont concernés. Je ne peux plus travailler à distance. Voir la capture jointe.,HIGH
+Base de données inaccessible,Toute l'équipe RH est bloquée depuis une heure. C'est bloquant pour la clôture de demain. Mon numéro de poste est le 155.,CRITICAL
+Ajouter un raccourci sur le bureau,Juste une petite remarque. Aucun impact sur mon travail. Mon numéro de poste est le 122.,LOW
+Problème de synchronisation du calendrier,Je peux continuer à travailler mais c'est gênant. Le message d'erreur apparaît au démarrage. Voir la capture jointe.,NORMAL
+Mise à jour Windows en échec,Cela arrive de temps en temps depuis deux jours. Juste une petite remarque. Je suis au bureau 378.,NORMAL
+Ordinateur lent au démarrage,Le problème ne concerne que mon poste. J'ai redémarré mais rien ne change.,NORMAL
+Demande de formation sur le site client,Quand vous aurez le temps. Juste une petite remarque. Merci d'avance.,LOW
+VPN ne fonctionne plus,Plusieurs collègues du service RH sont concernés. Plusieurs collègues du service comptabilité sont concernés. Voir la capture jointe.,HIGH
+Demande de nouveau clavier,Aucun impact sur mon travail. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,LOW
+Ajouter un raccourci sur le bureau,Ce serait plus confortable pour travailler. J'ai redémarré mais rien ne change. Mon numéro de poste est le 102.,LOW
+Outlook très lent,Cela arrive de temps en temps depuis lundi. J'ai redémarré mais rien ne change. Merci de me tenir informé.,NORMAL
+VPN ne fonctionne plus,Je ne peux plus travailler à distance. C'est bloquant pour la clôture de demain. Merci de me tenir informé.,HIGH
+Imprimante du service en panne,Plusieurs collègues du service logistique sont concernés. Les clients ne peuvent plus passer commande. Merci de me tenir informé.,HIGH
+Mot de passe expiré,J'ai redémarré mais rien ne change. Je ne peux plus travailler à distance.,NORMAL
+Question sur la messagerie,Ce serait plus confortable pour travailler. Aucun impact sur mon travail. Merci d'avance.,LOW
+Suggestion d'amélioration pour la comptabilité,Juste une petite remarque. Ce serait plus confortable pour travailler. Merci d'avance.,LOW
+Mot de passe expiré,Le problème ne concerne que mon poste. Ce n'est pas urgent. Mon numéro de poste est le 345.,NORMAL
+Logiciel à installer,Le problème ne concerne que mon poste. Le message d'erreur apparaît au démarrage. Je suis au bureau 420.,NORMAL
+Mot de passe expiré,Cela arrive de temps en temps depuis lundi. Aucun impact sur mon travail. Voir la capture jointe.,NORMAL
+Erreur sur le CRM,Le service commercial ne peut plus imprimer. Le problème touche toute l'équipe commercial. Merci d'avance.,HIGH
+Suggestion d'amélioration pour le CRM,Quand vous aurez le temps. Aucun impact sur mon travail. Merci de me tenir informé.,LOW
+Demande de formation sur le logiciel RH,Ce serait plus confortable pour travailler. Aucun impact sur mon travail.,LOW
+Problème d'affichage sur le logiciel RH,Le problème ne concerne que mon poste. Je peux continuer à travailler mais c'est gênant. Mon numéro de poste est le 276.,HIGH
+Imprimante qui bourre,Le problème ne concerne que mon poste. Quand vous aurez le temps. Merci d'avance.,NORMAL
+Demande de second écran,Aucun impact sur mon travail. Juste une petite remarque. Merci de me tenir informé.,LOW
+Webcam non détectée,Le message d'erreur apparaît au démarrage. Le problème touche toute l'équipe logistique. Je suis au bureau 120.,NORMAL
+Serveur de production en panne,Aucun utilisateur ne peut se connecter à le logiciel RH. Aucun utilisateur ne peut se connecter à l'ERP. Voir la capture jointe.,CRITICAL
+Demande de second écran,Ce serait plus confortable pour travailler. À prévoir pour le mois prochain si possible. Merci d'avance.,LOW
+Mise à jour Windows en échec,Le message d'erreur apparaît au démarrage. Un collègue m'a dépanné en attendant.,NORMAL
+Faute d'orthographe sur l'intranet,Ce serait plus confortable pour travailler. J'ai redémarré mais rien ne change. Je suis au bureau 433.,NORMAL
+Mise à jour Windows en échec,Un collègue m'a dépanné en attendant. J'ai redémarré mais rien ne change. Merci d'avance.,NORMAL
+Mise à jour Windows en échec,J'ai redémarré mais rien ne change. Je ne peux plus travailler à distance. Mon numéro de poste est le 231.,NORMAL
+Webcam non détectée,Je peux continuer à travailler mais c'est gênant. J'ai redémarré mais rien ne change. Merci de me tenir informé.,NORMAL
+Ordinateur lent au démarrage,Je peux continuer à travailler mais c'est gênant. Juste une petite remarque. Mon numéro de poste est le 305.,NORMAL
+Commandes bloquées dans le site client,Le service comptabilité ne peut plus imprimer. Plusieurs collègues du service logistique sont concernés. Je suis au bureau 110.,HIGH
+Problème de synchronisation du calendrier,Le message d'erreur apparaît au démarrage. Je peux continuer à travailler mais c'est gênant.,NORMAL
+Licence expirée sur la messagerie,Plusieurs collègues du service logistique sont concernés. Le problème touche toute l'équipe commercial. Voir la capture jointe.,HIGH
+Outlook très lent,Cela arrive de temps en temps depuis une heure. Le message d'erreur apparaît au démarrage. Merci d'avance.,NORMAL
+Problème d'affichage sur la paie,Je peux continuer à travailler mais c'est gênant. Le service logistique ne peut plus imprimer. Merci d'avance.,NORMAL
+Ajouter un raccourci sur le bureau,Aucun impact sur mon travail. Ce serait plus confortable pour travailler.,LOW
+Ordinateur lent au démarrage,J'ai redémarré mais rien ne change. Ce serait plus confortable pour travailler. Voir la capture jointe.,NORMAL
+Ordinateur lent au démarrage,Je peux continuer à travailler mais c'est gênant. Le message d'erreur apparaît au démarrage.,NORMAL
+Ajouter un raccourci sur le bureau,Aucun impact sur mon travail. Ce serait plus confortable pour travailler. Merci de me tenir informé.,LOW
+Impossible d'envoyer des mails,Je ne peux plus travailler à distance. Nous ne pouvons plus valider les commandes depuis ce matin. Mon numéro de poste est le 403.,HIGH
+Outlook très lent,Un collègue m'a dépanné en attendant. Un collègue m'a dépanné en attendant. Mon numéro de poste est le 340.,NORMAL
+Commandes bloquées dans la messagerie,Le problème touche toute l'équipe logistique. Le problème touche toute l'équipe support. Merci d'avance.,HIGH
+Changer le fond d'écran,Ce serait plus confortable pour travailler. Juste une petite remarque. Je suis au bureau 411.,LOW
+Question sur l'intranet,Ce n'est pas urgent. Le problème ne concerne que mon poste. Voir la capture jointe.,LOW
+Plus aucun accès à le site client,Les clients ne peuvent plus passer commande. Toute l'équipe commercial est bloquée depuis ce matin. Merci d'avance.,CRITICAL
+Logiciel à installer,Le message d'erreur apparaît au démarrage. Le problème ne concerne que mon poste. Voir la capture jointe.,NORMAL
+Ajouter un raccourci sur le bureau,Quand vous aurez le temps. À prévoir pour le mois prochain si possible. Voir la capture jointe.,LOW
+Commandes bloquées dans la comptabilité,Plusieurs collègues du service commercial sont concernés. Nous ne pouvons plus valider les commandes depuis hier. Voir la capture jointe.,HIGH
+Problème d'affichage sur la paie,Le problème ne concerne que mon poste. Cela arrive de temps en temps depuis deux jours. Mon numéro de poste est le 248.,NORMAL
+Problème d'affichage sur la messagerie,Le message d'erreur apparaît au démarrage. Je peux continuer à travailler mais c'est gênant. Voir la capture jointe.,NORMAL
+Webcam non détectée,J'ai redémarré mais rien ne change. Le message d'erreur apparaît au démarrage. Voir la capture jointe.,NORMAL
+Imprimante qui bourre,Le message d'erreur apparaît au démarrage. Un collègue m'a dépanné en attendant. Mon numéro de poste est le 343.,NORMAL
+Suggestion d'amélioration pour le logiciel RH,Ce serait plus confortable pour travailler. Cela arrive de temps en temps depuis deux jours.,LOW
+Imprimante du service en panne,Le service commercial ne peut plus imprimer. Je ne peux plus travailler à distance. Je suis au bureau 159.,HIGH
+Serveur de production en panne,Plus personne ne peut travailler. Plus personne ne peut travailler. Merci de me tenir informé.,CRITICAL
+Mise à jour Windows en échec,Le problème ne concerne que mon poste. Un collègue m'a dépanné en attendant.,NORMAL
+Outlook très lent,Le problème ne concerne que mon poste. À prévoir pour le mois prochain si possible. Je suis au bureau 415.,NORMAL
+Ordinateur lent au démarrage,J'ai redémarré mais rien ne change. J'ai redémarré mais rien ne change. Merci de me tenir informé.,NORMAL
+Problème d'affichage sur la comptabilité,Je peux continuer à travailler mais c'est gênant. Je ne peux plus travailler à distance. Merci de me tenir informé.,NORMAL
+Changer le fond d'écran,À prévoir pour le mois prochain si possible. Quand vous aurez le temps. Merci de me tenir informé.,LOW
+Demande de formation sur l'ERP,Juste une petite remarque. Juste une petite remarque. Merci de me tenir informé.,LOW
+Changer le fond d'écran,Ce n'est pas urgent. Quand vous aurez le temps. Je suis au bureau 168.,LOW
+Changer le fond d'écran,Ce serait plus confortable pour travailler. Un collègue m'a dépanné en attendant. Voir la capture jointe.,LOW
+Base de données inaccessible,Des fichiers ont été chiffrés sur plusieurs postes. Toute l'équipe support est bloquée depuis ce matin. Voir la capture jointe.,CRITICAL
+Suggestion d'amélioration pour la messagerie,Juste une petite remarque. Ce n'est pas urgent. Merci de me tenir informé.,LOW
+Ordinateur lent au démarrage,Le message d'erreur apparaît au démarrage. Cela arrive de temps en temps depuis deux jours. Voir la capture jointe.,NORMAL
+Site client hors service,Les clients ne peuvent plus passer commande. La production est arrêtée. Voir la capture jointe.,CRITICAL
+Ajouter un raccourci sur le bureau,Ce serait plus confortable pour travailler. Cela arrive de temps en temps depuis ce matin.,LOW
+Demande de nouveau clavier,Ce serait plus confortable pour travailler. J'ai redémarré mais rien ne change. Je suis au bureau 377.,NORMAL
+le CRM complètement arrêté,Plus personne ne peut travailler. Le problème touche toute l'équipe comptabilité. Merci de me tenir informé.,CRITICAL
+Imprimante du service en panne,Le service RH ne peut plus imprimer. Nous ne pouvons plus valider les commandes depuis ce matin. Mon numéro de poste est le 345.,HIGH
+Mise à jour Windows en échec,J'ai redémarré mais rien ne change. Un collègue m'a dépanné en attendant. Mon numéro de poste est le 165.,NORMAL
+Connexion Wi-Fi coupée dans le service,C'est bloquant pour la clôture de demain. Le problème touche toute l'équipe support. Merci de me tenir informé.,HIGH
+Logiciel à installer,Un collègue m'a dépanné en attendant. Plusieurs collègues du service support sont concernés. Merci de me tenir informé.,HIGH
+Mot de passe expiré,Le message d'erreur apparaît au démarrage. Le message d'erreur apparaît au démarrage. Mon numéro de poste est le 102.,NORMAL
+Panne générale du réseau,Plus personne ne peut travailler. Plus personne ne peut travailler. Je suis au bureau 335.,CRITICAL
+Mise à jour Windows en échec,J'ai redémarré mais rien ne change. Je ne peux plus travailler à distance. Voir la capture jointe.,NORMAL
+Imprimante du service en panne,Le problème touche toute l'équipe direction. Je ne peux plus travailler à distance. Mon numéro de poste est le 191.,CRITICAL
+Demande de second écran,Juste une petite remarque. À prévoir pour le mois prochain si possible. Merci d'avance.,LOW
+Demande de second écran,À prévoir pour le mois prochain si possible. Quand vous aurez le temps.,LOW
+Connexion Wi-Fi coupée dans le service,Le service RH ne peut plus imprimer. C'est bloquant pour la clôture de demain. Merci d'avance.,HIGH
+Connexion Wi-Fi coupée dans le service,Le problème touche toute l'équipe commercial. Nous ne pouvons plus valider les commandes depuis une heure. Je suis au bureau 431.,HIGH
+Impossible d'envoyer des mails,Je ne peux plus travailler à distance. Toutes les données de la journée semblent perdues. Merci de me tenir informé.,HIGH
+Imprimante qui bourre,Cela arrive de temps en temps depuis une heure. Le problème ne concerne que mon poste. Je suis au bureau 299.,NORMAL
+Mot de passe expiré,Le problème ne concerne que mon poste. Cela arrive de temps en temps depuis hier. Je suis au bureau 251.,NORMAL
+Accès refusé au dossier partagé,Plusieurs collègues du service direction sont concernés. Je ne peux plus travailler à distance. Voir la capture jointe.,HIGH
+Webcam non détectée,J'ai redémarré mais rien ne change. J'ai redémarré mais rien ne change. Mon numéro de poste est le 127.,NORMAL
+Problème de synchronisation du calendrier,Un collègue m'a dépanné en attendant. Aucun impact sur mon travail.,NORMAL
+Plus aucun accès à la comptabilité,Toute l'équipe commercial est bloquée depuis deux jours. Toute l'équipe RH est bloquée depuis lundi. Je suis au bureau 221.,CRITICAL
+Logiciel à installer,Le problème ne concerne que mon poste. Cela arrive de temps en temps depuis hier. Merci d'avance.,NORMAL
+Logiciel à installer,Je peux continuer à travailler mais c'est gênant. Juste une petite remarque. Merci d'avance.,NORMAL
+VPN ne fonctionne plus,Plusieurs collègues du service logistique sont concernés. La production est arrêtée. Voir la capture jointe.,NORMAL
+Base de données inaccessible,Toutes les données de la journée semblent perdues. Toute l'équipe RH est bloquée depuis deux jours. Merci de me tenir informé.,CRITICAL
+Problème de synchronisation du calendrier,J'ai redémarré mais rien ne change. C'est bloquant pour la clôture de demain. Merci de me tenir informé.,NORMAL
+Question sur le site client,Ce serait plus confortable pour travailler. Un collègue m'a dépanné en attendant. Je suis au bureau 112.,LOW
+Site client hors service,Plus personne ne peut travailler. Plusieurs collègues du service support sont concernés. Mon numéro de poste est le 139.,HIGH
+Mise à jour Windows en échec,Le problème ne concerne que mon poste. Un collègue m'a dépanné en attendant. Merci d'avance.,LOW
+Mise à jour Windows en échec,J'ai redémarré mais rien ne change. Le message d'erreur apparaît au démarrage. Merci d'avance.,NORMAL
+Imprimante qui bourre,Cela arrive de temps en temps depuis hier. Le message d'erreur apparaît au démarrage. Voir la capture jointe.,NORMAL
+Ordinateur lent au démarrage,J'ai redémarré mais rien ne change. Le message d'erreur apparaît au démarrage. Mon numéro de poste est le 239.,NORMAL
+Site client hors service,Plus personne ne peut travailler. La production est arrêtée. Merci d'avance.,HIGH
+Site client hors service,La production est arrêtée. Aucun utilisateur ne peut se connecter à le CRM. Mon numéro de poste est le 414.,CRITICAL
+Problème d'affichage sur la messagerie,Le message d'erreur apparaît au démarrage. J'ai redémarré mais rien ne change. Voir la capture jointe.,LOW
+Demande de formation sur le CRM,À prévoir pour le mois prochain si possible. À prévoir pour le mois prochain si possible. Voir la capture jointe.,NORMAL
+Demande de nouveau clavier,À prévoir pour le mois prochain si possible. Aucun impact sur mon travail. Je suis au bureau 409.,LOW
+Question sur le logiciel RH,Juste une petite remarque. Je peux continuer à travailler mais c'est gênant. Voir la capture jointe.,LOW
+Demande de second écran,Juste une petite remarque. J'ai redémarré mais rien ne change.,LOW
+Demande de second écran,À prévoir pour le mois prochain si possible. Ce serait plus confortable pour travailler. Je suis au bureau 338.,LOW
+Question sur le logiciel RH,Aucun impact sur mon travail. À prévoir pour le mois prochain si possible. Je suis au bureau 126.,LOW
+Problème d'affichage sur la paie,Le problème ne concerne que mon poste. Le message d'erreur apparaît au démarrage. Je suis au bureau 437.,NORMAL
+Ordinateur lent au démarrage,Cela arrive de temps en temps depuis lundi. Le service comptabilité ne peut plus imprimer. Je suis au bureau 174.,NORMAL
+VPN ne fonctionne plus,Le service RH ne peut plus imprimer. Le service direction ne peut plus imprimer. Voir la capture jointe.,HIGH
+Impossible d'envoyer des mails,C'est bloquant pour la clôture de demain. C'est bloquant pour la clôture de demain.,HIGH
+Imprimante qui bourre,Je peux continuer à travailler mais c'est gênant. Je peux continuer à travailler mais c'est gênant. Merci de me tenir informé.,NORMAL
+Problème d'affichage sur l'intranet,Un collègue m'a dépanné en attendant. Nous ne pouvons plus valider les commandes depuis lundi. Je suis au bureau 244.,NORMAL
+Connexion Wi-Fi coupée dans le service,Plusieurs collègues du service comptabilité sont concernés. J'ai redémarré mais rien ne change.,HIGH
+Suggestion d'amélioration pour la paie,Quand vous aurez le temps. À prévoir pour le mois prochain si possible. Je suis au bureau 358.,LOW
+Mot de passe expiré,Cela arrive de temps en temps depuis hier. Cela arrive de temps en temps depuis une heure. Voir la capture jointe.,NORMAL
+VPN ne fonctionne plus,C'est bloquant pour la clôture de demain. Cela arrive de temps en temps depuis ce matin. Mon numéro de poste est le 167.,HIGH
+Demande de second écran,Ce serait plus confortable pour travailler. Quand vous aurez le temps. Mon numéro de poste est le 323.,LOW
+Erreur sur le logiciel RH,Je ne peux plus travailler à distance. Le problème touche toute l'équipe direction. Merci d'avance.,HIGH
+Webcam non détectée,Le problème ne concerne que mon poste. C'est bloquant pour la clôture de demain. Je suis au bureau 426.,NORMAL
+Imprimante qui bourre,Un collègue m'a dépanné en attendant. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,NORMAL
+Plus aucun accès à le CRM,Des fichiers ont été chiffrés sur plusieurs postes. Plusieurs collègues du service comptabilité sont concernés. Merci de me tenir informé.,CRITICAL
+Accès refusé au dossier partagé,Je ne peux plus travailler à distance. Le problème touche toute l'équipe comptabilité. Je suis au bureau 142.,HIGH
+Commandes bloquées dans la messagerie,C'est bloquant pour la clôture de demain. Je peux continuer à travailler mais c'est gênant. Je suis au bureau 257.,HIGH
+Demande de second écran,Aucun impact sur mon travail. Juste une petite remarque. Je suis au bureau 304.,LOW
+Mise à jour Windows en échec,Le problème ne concerne que mon poste. Ce serait plus confortable pour travailler. Je suis au bureau 154.,NORMAL
+VPN ne fonctionne plus,Nous ne pouvons plus valider les commandes depuis ce matin. Je ne peux plus travailler à distance. Mon numéro de poste est le 443.,CRITICAL
+Problème de synchronisation du calendrier,Je peux continuer à travailler mais c'est gênant. Un collègue m'a dépanné en attendant. Voir la capture jointe.,NORMAL
+Perte de données sur le serveur,Toute l'équipe commercial est bloquée depuis deux jours. Les clients ne peuvent plus passer commande. Je suis au bureau 361.,CRITICAL
+Outlook très lent,Cela arrive de temps en temps depuis ce matin. Cela arrive de temps en temps depuis ce matin. Merci d'avance.,NORMAL
+Panne générale du réseau,Toutes les données de la journée semblent perdues. Plus personne ne peut travailler. Mon numéro de poste est le 378.,HIGH
+Faute d'orthographe sur l'intranet,Aucun impact sur mon travail. Ce serait plus confortable pour travailler.,LOW
+Outlook très lent,Un collègue m'a dépanné en attendant. J'ai redémarré mais rien ne change. Je suis au bureau 237.,NORMAL
+Site client hors service,Plus personne ne peut travailler. Aucun utilisateur ne peut se connecter à la messagerie. Merci de me tenir informé.,CRITICAL
+Outlook très lent,Cela arrive de temps en temps depuis hier. Le problème ne concerne que mon poste. Je suis au bureau 440.,NORMAL
+Suggestion d'amélioration pour l'intranet,À prévoir pour le mois prochain si possible. J'ai redémarré mais rien ne change. Voir la capture jointe.,LOW
+Mise à jour Windows en échec,Le message d'erreur apparaît au démarrage. Un collègue m'a dépanné en attendant. Voir la capture jointe.,NORMAL
+Demande de nouveau clavier,Juste une petite remarque. Juste une petite remarque. Voir la capture jointe.,LOW
+Problème d'affichage sur la paie,Le problème ne concerne que mon poste. J'ai redémarré mais rien ne change. Merci d'avance.,NORMAL
+Problème d'affichage sur la comptabilité,Un collègue m'a dépanné en attendant. Le message d'erreur apparaît au démarrage. Merci d'avance.,NORMAL
+Plus aucun accès à le site client,Toute l'équipe support est bloquée depuis une heure. La production est arrêtée. Je suis au bureau 216.,CRITICAL
+Suggestion d'amélioration pour le logiciel RH,Juste une petite remarque. Aucun impact sur mon travail. Merci de me tenir informé.,LOW
+Impossible d'envoyer des mails,Le service commercial ne peut plus imprimer. Le service logistique ne peut plus imprimer.,HIGH
+Rançongiciel détecté,Les clients ne peuvent plus passer commande. Les clients ne peuvent plus passer commande.,CRITICAL
+Ajouter un raccourci sur le bureau,Ce n'est pas urgent. Ce n'est pas urgent.,LOW
+Base de données inaccessible,La production est arrêtée. Les clients ne peuvent plus passer commande. Voir la capture jointe.,CRITICAL
+Base de données inaccessible,Les clients ne peuvent plus passer commande. La production est arrêtée.,CRITICAL
+Demande de second écran,Juste une petite remarque. Le message d'erreur apparaît au démarrage. Merci d'avance.,LOW
+Mise à jour Windows en échec,Le problème ne concerne que mon poste. Ce n'est pas urgent. Voir la capture jointe.,NORMAL
+Panne générale du réseau,Aucun utilisateur ne peut se connecter à la paie. La production est arrêtée. Mon numéro de poste est le 282.,CRITICAL
+Mot de passe expiré,J'ai redémarré mais rien ne change. J'ai redémarré mais rien ne change. Mon numéro de poste est le 215.,NORMAL
+Accès refusé au dossier partagé,Le service logistique ne peut plus imprimer. Le problème touche toute l'équipe support. Merci de me tenir informé.,HIGH
+le logiciel RH complètement arrêté,Des fichiers ont été chiffrés sur plusieurs postes. La production est arrêtée. Voir la capture jointe.,CRITICAL
+Commandes bloquées dans la messagerie,Le problème touche toute l'équipe support. Nous ne pouvons plus valider les commandes depuis ce matin. Merci de me tenir informé.,HIGH
+Ajouter un raccourci sur le bureau,Juste une petite remarque. Quand vous aurez le temps. Mon numéro de poste est le 158.,NORMAL
+Outlook très lent,Le problème ne concerne que mon poste. Juste une petite remarque. Mon numéro de poste est le 379.,NORMAL
+Mot de passe expiré,Un collègue m'a dépanné en attendant. Juste une petite remarque. Merci d'avance.,NORMAL
+Mot de passe expiré,Je peux continuer à travailler mais c'est gênant. Le problème ne concerne que mon poste.,NORMAL
+VPN ne fonctionne plus,Le service commercial ne peut plus imprimer. Je ne peux plus travailler à distance. Mon numéro de poste est le 282.,HIGH
+Erreur sur le site client,C'est bloquant pour la clôture de demain. Cela arrive de temps en temps depuis hier. Voir la capture jointe.,HIGH
+Mise à jour Windows en échec,Le message d'erreur apparaît au démarrage. Je peux continuer à travailler mais c'est gênant. Merci d'avance.,NORMAL
+Webcam non détectée,Cela arrive de temps en temps depuis ce matin. Le message d'erreur apparaît au démarrage. Mon numéro de poste est le 296.,NORMAL
+Plus aucun accès à la messagerie,Aucun utilisateur ne peut se connecter à la comptabilité. Les clients ne peuvent plus passer commande. Merci d'avance.,CRITICAL
+Mise à jour Windows en échec,Un collègue m'a dépanné en attendant. Cela arrive de temps en temps depuis ce matin. Je suis au bureau 345.,NORMAL
+Ordinateur lent au démarrage,Cela arrive de temps en temps depuis une heure. Je peux continuer à travailler mais c'est gênant.,NORMAL
+Commandes bloquées dans l'intranet,Nous ne pouvons plus valider les commandes depuis lundi. Le problème touche toute l'équipe comptabilité. Merci d'avance.,HIGH
+Impossible d'envoyer des mails,Je ne peux plus travailler à distance. Plusieurs collègues du service comptabilité sont concernés.,HIGH
+Perte de données sur le serveur,Des fichiers ont été chiffrés sur plusieurs postes. Les clients ne peuvent plus passer commande. Merci d'avance.,CRITICAL
+Accès refusé au dossier partagé,Le service logistique ne peut plus imprimer. Nous ne pouvons plus valider les commandes depuis lundi. Mon numéro de poste est le 449.,HIGH
+VPN ne fonctionne plus,Je ne peux plus travailler à distance. Nous ne pouvons plus valider les commandes depuis lundi. Mon numéro de poste est le 249.,HIGH
+Site client hors service,La production est arrêtée. Aucun utilisateur ne peut se connecter à la paie. Je suis au bureau 267.,CRITICAL
+Suggestion d'amélioration pour l'ERP,Aucun impact sur mon travail. Le problème ne concerne que mon poste. Merci d'avance.,LOW
+Problème de synchronisation du calendrier,Le problème ne concerne que mon poste. Le message d'erreur apparaît au démarrage.,NORMAL
+Logiciel à installer,Cela arrive de temps en temps depuis ce matin. J'ai redémarré mais rien ne change. Merci de me tenir informé.,NORMAL
+Impossible d'envoyer des mails,Je ne peux plus travailler à distance. Le service support ne peut plus imprimer.,HIGH
+Problème de synchronisation du calendrier,Le message d'erreur apparaît au démarrage. Nous ne pouvons plus valider les commandes depuis hier. Voir la capture jointe.,NORMAL
+VPN ne fonctionne plus,C'est bloquant pour la clôture de demain. La production est arrêtée. Merci d'avance.,HIGH
+Webcam non détectée,Un collègue m'a dépanné en attendant. Je peux continuer à travailler mais c'est gênant.,NORMAL
+Base de données inaccessible,Toute l'équipe logistique est bloquée depuis lundi. Le problème touche toute l'équipe comptabilité. Merci d'avance.,HIGH
+Problème de synchronisation du calendrier,Un collègue m'a dépanné en attendant. Je ne peux plus travailler à distance. Merci d'avance.,HIGH
+Problème de synchronisation du calendrier,Le problème ne concerne que mon poste. Cela arrive de temps en temps depuis une heure. Merci d'avance.,NORMAL
+Commandes bloquées dans la paie,Nous ne pouvons plus valider les commandes depuis lundi. Plusieurs collègues du service logistique sont concernés. Merci d'avance.,HIGH
+Suspicion de piratage,Toutes les données de la journée semblent perdues. Plus personne ne peut travailler. Merci d'avance.,CRITICAL
+Demande de second écran,Ce serait plus confortable pour travailler. Je peux continuer à travailler mais c'est gênant. Je suis au bureau 400.,LOW
+Problème d'affichage sur la comptabilité,Je peux continuer à travailler mais c'est gênant. Ce n'est pas urgent. Je suis au bureau 371.,NORMAL
+Licence expirée sur la messagerie,Plusieurs collègues du service support sont concernés. C'est bloquant pour la clôture de demain. Merci d'avance.,HIGH
+Connexion Wi-Fi coupée dans le service,Plusieurs collègues du service direction sont concernés. Le service comptabilité ne peut plus imprimer.,HIGH
+Demande de nouveau clavier,Aucun impact sur mon travail. Ce serait plus confortable pour travailler. Voir la capture jointe.,LOW
+Connexion Wi-Fi coupée dans le service,Je ne peux plus travailler à distance. Je ne peux plus travailler à distance. Merci de me tenir informé.,HIGH
+Ordinateur lent au démarrage,Je peux continuer à travailler mais c'est gênant. J'ai redémarré mais rien ne change. Je suis au bureau 260.,NORMAL
+VPN ne fonctionne plus,C'est bloquant pour la clôture de demain. Les clients ne peuvent plus passer commande.,HIGH
+Mot de passe expiré,Cela arrive de temps en temps depuis ce matin. Nous ne pouvons plus valider les commandes depuis hier. Mon numéro de poste est le 252.,NORMAL
+Faute d'orthographe sur l'intranet,À prévoir pour le mois prochain si possible. Ce n'est pas urgent. Je suis au bureau 157.,LOW
+Erreur sur la comptabilité,Nous ne pouvons plus valider les commandes depuis hier. C'est bloquant pour la clôture de demain. Merci de me tenir informé.,HIGH
+Impossible d'envoyer des mails,C'est bloquant pour la clôture de demain. Le service RH ne peut plus imprimer.,HIGH
+Connexion Wi-Fi coupée dans le service,Le service support ne peut plus imprimer. Toute l'équipe RH est bloquée depuis ce matin. Je suis au bureau 184.,HIGH
+Plus aucun accès à l'intranet,Aucun utilisateur ne peut se connecter à l'intranet. Les clients ne peuvent plus passer commande. Merci d'avance.,CRITICAL
+Demande de nouveau clavier,Juste une petite remarque. Quand vous aurez le temps. Mon numéro de poste est le 211.,LOW
+Commandes bloquées dans le site client,Le service commercial ne peut plus imprimer. Nous ne pouvons plus valider les commandes depuis deux jours. Merci d'avance.,CRITICAL
+Serveur de production en panne,Des fichiers ont été chiffrés sur plusieurs postes. Je ne peux plus travailler à distance. Merci d'avance.,CRITICAL
+Logiciel à installer,Le problème ne concerne que mon poste. Cela arrive de temps en temps depuis lundi. Merci d'avance.,NORMAL
+Changer le fond d'écran,À prévoir pour le mois prochain si possible. Ce n'est pas urgent. Voir la capture jointe.,LOW
+Plus aucun accès à la paie,Des fichiers ont été chiffrés sur plusieurs postes. Nous ne pouvons plus valider les commandes depuis une heure. Merci de me tenir informé.,HIGH
+Commandes bloquées dans l'intranet,C'est bloquant pour la clôture de demain. C'est bloquant pour la clôture de demain. Mon numéro de poste est le 201.,HIGH
+Commandes bloquées dans le site client,Le service RH ne peut plus imprimer. Le message d'erreur apparaît au démarrage.,HIGH
+Faute d'orthographe sur l'intranet,Ce serait plus confortable pour travailler. Ce n'est pas urgent.,LOW
+Ajouter un raccourci sur le bureau,Quand vous aurez le temps. Aucun impact sur mon travail. Mon numéro de poste est le 251.,LOW
+Erreur sur la comptabilité,Je ne peux plus travailler à distance. Plusieurs collègues du service direction sont concernés. Merci de me tenir informé.,HIGH
+Outlook très lent,Cela arrive de temps en temps depuis une heure. Je peux continuer à travailler mais c'est gênant. Je suis au bureau 229.,NORMAL
+Ajouter un raccourci sur le bureau,À prévoir pour le mois prochain si possible. Quand vous aurez le temps.,LOW
+VPN ne fonctionne plus,Nous ne pouvons plus valider les commandes depuis ce matin. Le service direction ne peut plus imprimer. Merci de me tenir informé.,HIGH
+Problème de synchronisation du calendrier,J'ai redémarré mais rien ne change. Un collègue m'a dépanné en attendant.,NORMAL
+Imprimante qui bourre,Le problème ne concerne que mon poste. Un collègue m'a dépanné en attendant. Je suis au bureau 325.,NORMAL
+Mise à jour Windows en échec,Cela arrive de temps en temps depuis hier. Je peux continuer à travailler mais c'est gênant.,NORMAL
+Mot de passe expiré,Le message d'erreur apparaît au démarrage. Cela arrive de temps en temps depuis lundi. Je suis au bureau 212.,NORMAL
+Mise à jour Windows en échec,Le problème ne concerne que mon poste. J'ai redémarré mais rien ne change.,NORMAL
+Imprimante qui bourre,Je peux continuer à travailler mais c'est gênant. Le problème ne concerne que mon poste. Merci d'avance.,NORMAL
+Commandes bloquées dans l'intranet,C'est bloquant pour la clôture de demain. Le problème touche toute l'équipe direction. Merci d'avance.,HIGH
+Mot de passe expiré,J'ai redémarré mais rien ne change. Cela arrive de temps en temps depuis lundi. Je suis au bureau 146.,NORMAL
+Ordinateur lent au démarrage,Cela arrive de temps en temps depuis une heure. J'ai redémarré mais rien ne change. Merci de me tenir informé.,NORMAL
+VPN ne fonctionne plus,Nous ne pouvons plus valider les commandes depuis hier. C'est bloquant pour la clôture de demain. Je suis au bureau 412.,HIGH
+Ordinateur lent au démarrage,Le message d'erreur apparaît au démarrage. Je peux continuer à travailler mais c'est gênant. Merci d'avance.,NORMAL
+Commandes bloquées dans la paie,Le problème touche toute l'équipe support. Plus personne ne peut travailler. Voir la capture jointe.,HIGH
+Demande de formation sur la paie,Ce n'est pas urgent. Un collègue m'a dépanné en attendant. Mon numéro de poste est le 386.,LOW
+Licence expirée sur le CRM,Le problème touche toute l'équipe support. Toutes les données de la journée semblent perdues.,HIGH
+Ajouter un raccourci sur le bureau,Aucun impact sur mon travail. À prévoir pour le mois prochain si possible. Merci d'avance.,LOW
+Suggestion d'amélioration pour le logiciel RH,Quand vous aurez le temps. Juste une petite remarque. Merci de me tenir informé.,LOW
+Erreur sur la messagerie,Le problème touche toute l'équipe support. Plus personne ne peut travailler. Je suis au bureau 213.,CRITICAL
+Ajouter un raccourci sur le bureau,Ce n'est pas urgent. Juste une petite remarque. Je suis au bureau 171.,LOW
+Ordinateur lent au démarrage,Je peux continuer à travailler mais c'est gênant. À prévoir pour le mois prochain si possible. Je suis au bureau 156.,NORMAL
+Erreur sur l'intranet,Nous ne pouvons plus valider les commandes depuis deux jours. Nous ne pouvons plus valider les commandes depuis deux jours.,HIGH
+Suspicion de piratage,Toute l'équipe comptabilité est bloquée depuis deux jours. La production est arrêtée. Merci d'avance.,CRITICAL
+Licence expirée sur le CRM,C'est bloquant pour la clôture de demain. Toutes les données de la journée semblent perdues. Merci d'avance.,HIGH
+Perte de données sur le serveur,Les clients ne peuvent plus passer commande. Toutes les données de la journée semblent perdues. Merci d'avance.,CRITICAL
+Logiciel à installer,J'ai redémarré mais rien ne change. J'ai redémarré mais rien ne change. Mon numéro de poste est le 144.,NORMAL
+l'ERP complètement arrêté,Les clients ne peuvent plus passer commande. La production est arrêtée. Mon numéro de poste est le 389.,CRITICAL
+Demande de second écran,Aucun impact sur mon travail. Quand vous aurez le temps. Je suis au bureau 148.,LOW
+VPN ne fonctionne plus,Le problème touche toute l'équipe direction. Plusieurs collègues du service support sont concernés. Merci de me tenir informé.,HIGH
+Demande de formation sur l'ERP,Ce serait plus confortable pour travailler. Je peux continuer à travailler mais c'est gênant. Merci de me tenir informé.,LOW
+Problème d'affichage sur le CRM,Cela arrive de temps en temps depuis deux jours. Je peux continuer à travailler mais c'est gênant. Je suis au bureau 163.,NORMAL
+Mise à jour Windows en échec,Je peux continuer à travailler mais c'est gênant. Je peux continuer à travailler mais c'est gênant. Merci d'avance.,NORMAL
+Webcam non détectée,Cela arrive de temps en temps depuis hier. Le problème ne concerne que mon poste.,NORMAL
+Imprimante qui bourre,Cela arrive de temps en temps depuis une heure. J'ai redémarré mais rien ne change. Merci d'avance.,NORMAL
+Question sur le logiciel RH,Quand vous aurez le temps. Juste une petite remarque. Voir la capture jointe.,LOW
+Impossible d'envoyer des mails,Je ne peux plus travailler à distance. C'est bloquant pour la clôture de demain. Voir la capture jointe.,HIGH
+Ajouter un raccourci sur le bureau,Ce n'est pas urgent. Quand vous aurez le temps. Merci de me tenir informé.,LOW
+Licence expirée sur le site client,C'est bloquant pour la clôture de demain. Le service commercial ne peut plus imprimer. Je suis au bureau 268.,HIGH
+Demande de formation sur l'intranet,À prévoir pour le mois prochain si possible. Ce serait plus confortable pour travailler.,LOW
+Imprimante qui bourre,Un collègue m'a dépanné en attendant. Le problème ne concerne que mon poste. Merci d'avance.,NORMAL
+Logiciel à installer,J'ai redémarré mais rien ne change. J'ai redémarré mais rien ne change.,NORMAL
+Webcam non détectée,Un collègue m'a dépanné en attendant. Un collègue m'a dépanné en attendant.,NORMAL
+Problème de synchronisation du calendrier,Je peux continuer à travailler mais c'est gênant. Le message d'erreur apparaît au démarrage. Mon numéro de poste est le 314.,NORMAL
+Faute d'orthographe sur l'intranet,Aucun impact sur mon travail. Aucun impact sur mon travail. Je suis au bureau 127.,LOW
+Ajouter un raccourci sur le bureau,Aucun impact sur mon travail. Juste une petite remarque. Merci de me tenir informé.,NORMAL
+Problème de synchronisation du calendrier,Le problème ne concerne que mon poste. Le message d'erreur apparaît au démarrage. Merci de me tenir informé.,NORMAL
+Imprimante du service en panne,Plusieurs collègues du service logistique sont concernés. Je ne peux plus travailler à distance. Merci d'avance.,CRITICAL
+Connexion Wi-Fi coupée dans le service,Je ne peux plus travailler à distance. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,CRITICAL
+Accès refusé au dossier partagé,Plusieurs collègues du service direction sont concernés. Je peux continuer à travailler mais c'est gênant. Merci de me tenir informé.,HIGH
+Outlook très lent,Cela arrive de temps en temps depuis une heure. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,NORMAL
+Plus aucun accès à l'ERP,Toute l'équipe support est bloquée depuis ce matin. Des fichiers ont été chiffrés sur plusieurs postes. Merci de me tenir informé.,CRITICAL
+Perte de données sur le serveur,Aucun utilisateur ne peut se connecter à le CRM. Toutes les données de la journée semblent perdues. Merci d'avance.,CRITICAL
+Logiciel à installer,Je peux continuer à travailler mais c'est gênant. Le problème ne concerne que mon poste. Je suis au bureau 320.,NORMAL
+Webcam non détectée,Le message d'erreur apparaît au démarrage. C'est bloquant pour la clôture de demain. Voir la capture jointe.,NORMAL
+Faute d'orthographe sur l'intranet,Ce n'est pas urgent. Le message d'erreur apparaît au démarrage. Mon numéro de poste est le 143.,LOW
+Plus aucun accès à la messagerie,Toute l'équipe support est bloquée depuis deux jours. Toute l'équipe logistique est bloquée depuis lundi. Merci d'avance.,CRITICAL
+Demande de second écran,Aucun impact sur mon travail. Juste une petite remarque. Merci d'avance.,LOW
+Mise à jour Windows en échec,Un collègue m'a dépanné en attendant. Un collègue m'a dépanné en attendant. Mon numéro de poste est le 245.,NORMAL
+Logiciel à installer,J'ai redémarré mais rien ne change. Le message d'erreur apparaît au démarrage. Voir la capture jointe.,NORMAL
+Problème d'affichage sur la comptabilité,Cela arrive de temps en temps depuis une heure. Un collègue m'a dépanné en attendant. Voir la capture jointe.,NORMAL
+Changer le fond d'écran,À prévoir pour le mois prochain si possible. Le message d'erreur apparaît au démarrage. Mon numéro de poste est le 432.,LOW
+Imprimante qui bourre,Le message d'erreur apparaît au démarrage. Aucun impact sur mon travail. Voir la capture jointe.,NORMAL
+Base de données inaccessible,Toute l'équipe logistique est bloquée depuis deux jours. Aucun utilisateur ne peut se connecter à la paie. Mon numéro de poste est le 378.,CRITICAL
+Faute d'orthographe sur l'intranet,Ce serait plus confortable pour travailler. À prévoir pour le mois prochain si possible.,LOW
+Problème d'affichage sur le CRM,Je peux continuer à travailler mais c'est gênant. Je peux continuer à travailler mais c'est gênant. Voir la capture jointe.,NORMAL
+Webcam non détectée,Un collègue m'a dépanné en attendant. Quand vous aurez le temps. Je suis au bureau 111.,NORMAL
+Webcam non détectée,J'ai redémarré mais rien ne change. Le problème ne concerne que mon poste.,NORMAL
+Changer le fond d'écran,Quand vous aurez le temps. Quand vous aurez le temps. Je suis au bureau 139.,LOW
+Licence expirée sur le logiciel RH,Le problème touche toute l'équipe RH. La production est arrêtée. Merci de me tenir informé.,HIGH
+Faute d'orthographe sur l'intranet,Juste une petite remarque. Cela arrive de temps en temps depuis ce matin. Merci de me tenir informé.,LOW
+Problème de synchronisation du calendrier,Le problème ne concerne que mon poste. Un collègue m'a dépanné en attendant.,NORMAL
+Problème de synchronisation du calendrier,Un collègue m'a dépanné en attendant. Le problème ne concerne que mon poste. Merci de me tenir informé.,NORMAL
+Ordinateur lent au démarrage,J'ai redémarré mais rien ne change. J'ai redémarré mais rien ne change. Je suis au bureau 337.,NORMAL
+Problème de synchronisation du calendrier,Le problème ne concerne que mon poste. Cela arrive de temps en temps depuis une heure. Voir la capture jointe.,NORMAL
+Mot de passe expiré,Le problème ne concerne que mon poste. Aucun impact sur mon travail. Je suis au bureau 280.,NORMAL
+Faute d'orthographe sur l'intranet,Juste une petite remarque. Aucun impact sur mon travail. Je suis au bureau 398.,LOW
+Commandes bloquées dans le logiciel RH,Plusieurs collègues du service support sont concernés. Plusieurs collègues du service commercial sont concernés. Voir la capture jointe.,HIGH
+Problème d'affichage sur la comptabilité,Cela arrive de temps en temps depuis hier. Un collègue m'a dépanné en attendant. Je suis au bureau 368.,NORMAL
+Question sur le logiciel RH,Juste une petite remarque. Aucun impact sur mon travail. Je suis au bureau 422.,LOW
+Site client hors service,Des fichiers ont été chiffrés sur plusieurs postes. Aucun utilisateur ne peut se connecter à la messagerie. Voir la capture jointe.,CRITICAL
+Ordinateur lent au démarrage,J'ai redémarré mais rien ne change. Le message d'erreur apparaît au démarrage.,NORMAL
+Erreur sur le logiciel RH,Je ne peux plus travailler à distance. Le service comptabilité ne peut plus imprimer. Merci de me tenir informé.,HIGH
+Mise à jour Windows en échec,Cela arrive de temps en temps depuis une heure. À prévoir pour le mois prochain si possible.,NORMAL
+Problème d'affichage sur le CRM,Un collègue m'a dépanné en attendant. Ce serait plus confortable pour travailler. Voir la capture jointe.,NORMAL
+Impossible d'envoyer des mails,Je ne peux plus travailler à distance. Le service support ne peut plus imprimer. Voir la capture jointe.,HIGH
+Suggestion d'amélioration pour la messagerie,Juste une petite remarque. Aucun impact sur mon travail. Merci d'avance.,LOW
+Connexion Wi-Fi coupée dans le service,Plusieurs collègues du service comptabilité sont concernés. C'est bloquant pour la clôture de demain. Je suis au bureau 117.,HIGH
+Imprimante qui bourre,Un collègue m'a dépanné en attendant. Le message d'erreur apparaît au démarrage. Je suis au bureau 386.,NORMAL
+Demande de nouveau clavier,Juste une petite remarque. Aucun impact sur mon travail. Je suis au bureau 360.,LOW
+Problème de synchronisation du calendrier,Un collègue m'a dépanné en attendant. Le message d'erreur apparaît au démarrage. Merci de me tenir informé.,NORMAL
+Question sur l'ERP,Ce n'est pas urgent. Aucun impact sur mon travail.,LOW
+Outlook très lent,Le message d'erreur apparaît au démarrage. Cela arrive de temps en temps depuis ce matin.,NORMAL
+VPN ne fonctionne plus,Le service logistique ne peut plus imprimer. Le problème touche toute l'équipe direction. Voir la capture jointe.,HIGH
+Ordinateur lent au démarrage,Le message d'erreur apparaît au démarrage. Un collègue m'a dépanné en attendant. Mon numéro de poste est le 359.,NORMAL
+Imprimante qui bourre,J'ai redémarré mais rien ne change. J'ai redémarré mais rien ne change. Merci de me tenir informé.,NORMAL
+Faute d'orthographe sur l'intranet,Aucun impact sur mon travail. Ce n'est pas urgent. Mon numéro de poste est le 436.,NORMAL
+Accès refusé au dossier partagé,Nous ne pouvons plus valider les commandes depuis hier. Je peux continuer à travailler mais c'est gênant. Je suis au bureau 336.,HIGH
+Outlook très lent,Le problème ne concerne que mon poste. Le problème ne concerne que mon poste. Je suis au bureau 248.,NORMAL
+Logiciel à installer,Cela arrive de temps en temps depuis deux jours. Le message d'erreur apparaît au démarrage. Voir la capture jointe.,NORMAL
+Licence expirée sur l'ERP,Le service comptabilité ne peut plus imprimer. Nous ne pouvons plus valider les commandes depuis ce matin. Je suis au bureau 247.,HIGH
+Problème d'affichage sur la comptabilité,Cela arrive de temps en temps depuis ce matin. Juste une petite remarque. Voir la capture jointe.,NORMAL
+Ajouter un raccourci sur le bureau,Ce serait plus confortable pour travailler. Ce n'est pas urgent. Merci d'avance.,LOW
+Logiciel à installer,Le message d'erreur apparaît au démarrage. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,NORMAL
+Changer le fond d'écran,Quand vous aurez le temps. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,LOW
+Erreur sur le site client,Plusieurs collègues du service logistique sont concernés. Le service support ne peut plus imprimer. Mon numéro de poste est le 347.,HIGH
+Demande de second écran,Quand vous aurez le temps. Ce n'est pas urgent. Je suis au bureau 346.,LOW
+Outlook très lent,Le message d'erreur apparaît au démarrage. Cela arrive de temps en temps depuis ce matin. Merci d'avance.,NORMAL
+Commandes bloquées dans le logiciel RH,Le problème touche toute l'équipe RH. Je ne peux plus travailler à distance. Merci d'avance.,HIGH
+Mot de passe expiré,Je peux continuer à travailler mais c'est gênant. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,NORMAL
+Problème de synchronisation du calendrier,J'ai redémarré mais rien ne change. Cela arrive de temps en temps depuis une heure. Merci d'avance.,NORMAL
+Demande de second écran,À prévoir pour le mois prochain si possible. Cela arrive de temps en temps depuis deux jours. Je suis au bureau 393.,LOW
+Connexion Wi-Fi coupée dans le service,Le service commercial ne peut plus imprimer. C'est bloquant pour la clôture de demain. Mon numéro de poste est le 430.,HIGH
+Licence expirée sur la comptabilité,Le service commercial ne peut plus imprimer. Je ne peux plus travailler à distance.,HIGH
+Changer le fond d'écran,Juste une petite remarque. Ce n'est pas urgent.,LOW
+Webcam non détectée,J'ai redémarré mais rien ne change. Un collègue m'a dépanné en attendant. Mon numéro de poste est le 220.,NORMAL
+Outlook très lent,Le message d'erreur apparaît au démarrage. Le problème ne concerne que mon poste. Merci de me tenir informé.,NORMAL
+VPN ne fonctionne plus,Le problème touche toute l'équipe RH. Plus personne ne peut travailler. Merci de me tenir informé.,HIGH
+Logiciel à installer,J'ai redémarré mais rien ne change. Ce n'est pas urgent. Voir la capture jointe.,NORMAL
+Mot de passe expiré,Je peux continuer à travailler mais c'est gênant. Un collègue m'a dépanné en attendant.,NORMAL
+Plus aucun accès à le logiciel RH,Des fichiers ont été chiffrés sur plusieurs postes. Toute l'équipe comptabilité est bloquée depuis ce matin. Je suis au bureau 359.,CRITICAL
+Site client hors service,Les clients ne peuvent plus passer commande. La production est arrêtée. Merci de me tenir informé.,CRITICAL
+Suspicion de piratage,Toute l'équipe direction est bloquée depuis deux jours. La production est arrêtée. Merci d'avance.,CRITICAL
+Imprimante du service en panne,C'est bloquant pour la clôture de demain. C'est bloquant pour la clôture de demain.,HIGH
+Rançongiciel détecté,Les clients ne peuvent plus passer commande. Le service commercial ne peut plus imprimer. Je suis au bureau 283.,CRITICAL
+Accès refusé au dossier partagé,C'est bloquant pour la clôture de demain. Je ne peux plus travailler à distance. Merci de me tenir informé.,HIGH
+Webcam non détectée,Un collègue m'a dépanné en attendant. Ce n'est pas urgent. Merci de me tenir informé.,NORMAL
+VPN ne fonctionne plus,Le problème touche toute l'équipe commercial. Nous ne pouvons plus valider les commandes depuis une heure. Je suis au bureau 266.,HIGH
+Mise à jour Windows en échec,Un collègue m'a dépanné en attendant. Un collègue m'a dépanné en attendant. Je suis au bureau 243.,NORMAL
+Mise à jour Windows en échec,Je peux continuer à travailler mais c'est gênant. J'ai redémarré mais rien ne change. Merci d'avance.,NORMAL
+Suggestion d'amélioration pour le logiciel RH,À prévoir pour le mois prochain si possible. Aucun impact sur mon travail. Je suis au bureau 374.,LOW
+Outlook très lent,Le message d'erreur apparaît au démarrage. Je peux continuer à travailler mais c'est gênant. Je suis au bureau 427.,NORMAL
+Demande de nouveau clavier,Ce serait plus confortable pour travailler. Un collègue m'a dépanné en attendant.,LOW
+Webcam non détectée,Le problème ne concerne que mon poste. Plusieurs collègues du service comptabilité sont concernés. Merci d'avance.,NORMAL
+Ajouter un raccourci sur le bureau,Quand vous aurez le temps. Juste une petite remarque. Merci de me tenir informé.,LOW
+VPN ne fonctionne plus,Je ne peux plus travailler à distance. Le problème touche toute l'équipe logistique. Voir la capture jointe.,HIGH
+Panne générale du réseau,Les clients ne peuvent plus passer commande. Aucun utilisateur ne peut se connecter à le site client. Voir la capture jointe.,CRITICAL
+Mot de passe expiré,Cela arrive de temps en temps depuis ce matin. Je peux continuer à travailler mais c'est gênant. Je suis au bureau 275.,NORMAL
+Suspicion de piratage,Des fichiers ont été chiffrés sur plusieurs postes. Nous ne pouvons plus valider les commandes depuis hier. Voir la capture jointe.,CRITICAL
+Webcam non détectée,Le problème ne concerne que mon poste. J'ai redémarré mais rien ne change. Merci d'avance.,NORMAL
+Question sur le site client,Aucun impact sur mon travail. Ce serait plus confortable pour travailler.,LOW
+Problème d'affichage sur la paie,J'ai redémarré mais rien ne change. À prévoir pour le mois prochain si possible. Mon numéro de poste est le 327.,NORMAL
+Licence expirée sur le site client,C'est bloquant pour la clôture de demain. Nous ne pouvons plus valider les commandes depuis lundi.,HIGH
+Mise à jour Windows en échec,Je peux continuer à travailler mais c'est gênant. Le message d'erreur apparaît au démarrage. Voir la capture jointe.,NORMAL
+Ordinateur lent au démarrage,Un collègue m'a dépanné en attendant. J'ai redémarré mais rien ne change.,NORMAL
+Accès refusé au dossier partagé,Le problème touche toute l'équipe direction. Le problème touche toute l'équipe RH. Mon numéro de poste est le 367.,HIGH
+Ordinateur lent au démarrage,Le problème ne concerne que mon poste. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,NORMAL
+Plus aucun accès à la messagerie,Toutes les données de la journée semblent perdues. Aucun utilisateur ne peut se connecter à l'intranet. Je suis au bureau 174.,CRITICAL
+Problème de synchronisation du calendrier,J'ai redémarré mais rien ne change. Le service logistique ne peut plus imprimer. Voir la capture jointe.,HIGH
+Suspicion de piratage,Des fichiers ont été chiffrés sur plusieurs postes. Les clients ne peuvent plus passer commande.,CRITICAL
+Panne générale du réseau,Plus personne ne peut travailler. Les clients ne peuvent plus passer commande. Merci de me tenir informé.,CRITICAL
+Mot de passe expiré,Le message d'erreur apparaît au démarrage. Cela arrive de temps en temps depuis une heure. Je suis au bureau 359.,NORMAL
+Problème de synchronisation du calendrier,J'ai redémarré mais rien ne change. Un collègue m'a dépanné en attendant. Je suis au bureau 146.,NORMAL
+Erreur sur la comptabilité,Nous ne pouvons plus valider les commandes depuis hier. Nous ne pouvons plus valider les commandes depuis lundi. Voir la capture jointe.,HIGH
+Outlook très lent,Je peux continuer à travailler mais c'est gênant. Je peux continuer à travailler mais c'est gênant. Je suis au bureau 422.,NORMAL
+Imprimante qui bourre,Le problème ne concerne que mon poste. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,NORMAL
+Mise à jour Windows en échec,Le problème ne concerne que mon poste. Nous ne pouvons plus valider les commandes depuis lundi.,NORMAL
+Imprimante qui bourre,Le problème ne concerne que mon poste. Cela arrive de temps en temps depuis deux jours. Je suis au bureau 268.,NORMAL
+Accès refusé au dossier partagé,C'est bloquant pour la clôture de demain. C'est bloquant pour la clôture de demain. Je suis au bureau 202.,HIGH
+Suspicion de piratage,Des fichiers ont été chiffrés sur plusieurs postes. Toutes les données de la journée semblent perdues. Je suis au bureau 333.,CRITICAL
+Demande de nouveau clavier,Aucun impact sur mon travail. Quand vous aurez le temps. Je suis au bureau 167.,LOW
+Changer le fond d'écran,Aucun impact sur mon travail. Aucun impact sur mon travail. Je suis au bureau 366.,LOW
+Commandes bloquées dans le CRM,Nous ne pouvons plus valider les commandes depuis deux jours. Le problème touche toute l'équipe direction. Merci d'avance.,CRITICAL
+Erreur sur l'ERP,Nous ne pouvons plus valider les commandes depuis une heure. Je ne peux plus travailler à distance.,HIGH
+Mot de passe expiré,Le problème ne concerne que mon poste. Le problème ne concerne que mon poste. Voir la capture jointe.,NORMAL
+Problème de synchronisation du calendrier,Un collègue m'a dépanné en attendant. Le problème ne concerne que mon poste.,NORMAL
+Demande de formation sur l'intranet,Aucun impact sur mon travail. À prévoir pour le mois prochain si possible. Je suis au bureau 326.,LOW
+Licence expirée sur le logiciel RH,Nous ne pouvons plus valider les commandes depuis hier. C'est bloquant pour la clôture de demain. Je suis au bureau 285.,HIGH
+Demande de second écran,Ce serait plus confortable pour travailler. Aucun impact sur mon travail. Merci d'avance.,LOW
+Suggestion d'amélioration pour l'ERP,Aucun impact sur mon travail. Ce serait plus confortable pour travailler. Merci de me tenir informé.,LOW
+Webcam non détectée,Je peux continuer à travailler mais c'est gênant. Juste une petite remarque. Voir la capture jointe.,NORMAL
+Suggestion d'amélioration pour la comptabilité,À prévoir pour le mois prochain si possible. Quand vous aurez le temps. Merci d'avance.,LOW
+Problème de synchronisation du calendrier,J'ai redémarré mais rien ne change. Cela arrive de temps en temps depuis deux jours. Merci de me tenir informé.,NORMAL
+Ajouter un raccourci sur le bureau,À prévoir pour le mois prochain si possible. Ce n'est pas urgent. Mon numéro de poste est le 370.,LOW
+Connexion Wi-Fi coupée dans le service,Le service support ne peut plus imprimer. Le service logistique ne peut plus imprimer.,HIGH
+Demande de second écran,Quand vous aurez le temps. Ce n'est pas urgent. Mon numéro de poste est le 376.,LOW
+Demande de nouveau clavier,Juste une petite remarque. À prévoir pour le mois prochain si possible. Je suis au bureau 193.,LOW
+Question sur la paie,Ce n'est pas urgent. Juste une petite remarque. Je suis au bureau 295.,LOW
+Erreur sur la messagerie,Plusieurs collègues du service commercial sont concernés. Je ne peux plus travailler à distance. Mon numéro de poste est le 242.,HIGH
+Outlook très lent,J'ai redémarré mais rien ne change. Le message d'erreur apparaît au démarrage. Mon numéro de poste est le 295.,NORMAL
+Problème d'affichage sur le site client,Le message d'erreur apparaît au démarrage. Le problème ne concerne que mon poste.,NORMAL
+Problème de synchronisation du calendrier,Un collègue m'a dépanné en attendant. Le message d'erreur apparaît au démarrage.,HIGH
+Imprimante qui bourre,Un collègue m'a dépanné en attendant. Quand vous aurez le temps. Merci de me tenir informé.,NORMAL
+Imprimante du service en panne,Je ne peux plus travailler à distance. Le problème touche toute l'équipe comptabilité.,NORMAL
+Suggestion d'amélioration pour la comptabilité,Quand vous aurez le temps. Aucun impact sur mon travail. Voir la capture jointe.,LOW
+VPN ne fonctionne plus,C'est bloquant pour la clôture de demain. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,HIGH
+Accès refusé au dossier partagé,Je ne peux plus travailler à distance. Plusieurs collègues du service comptabilité sont concernés. Merci d'avance.,HIGH
+VPN ne fonctionne plus,Nous ne pouvons plus valider les commandes depuis une heure. C'est bloquant pour la clôture de demain. Voir la capture jointe.,HIGH
+Question sur le CRM,Ce serait plus confortable pour travailler. À prévoir pour le mois prochain si possible. Merci de me tenir informé.,LOW
+Demande de second écran,Aucun impact sur mon travail. Quand vous aurez le temps.,LOW
+Faute d'orthographe sur l'intranet,Juste une petite remarque. Un collègue m'a dépanné en attendant.,LOW
+Commandes bloquées dans le logiciel RH,Le service direction ne peut plus imprimer. Le problème touche toute l'équipe RH. Merci d'avance.,HIGH
+Problème d'affichage sur la paie,Je peux continuer à travailler mais c'est gênant. Je peux continuer à travailler mais c'est gênant. Mon numéro de poste est le 233.,NORMAL
+Mise à jour Windows en échec,Cela arrive de temps en temps depuis lundi. Le problème ne concerne que mon poste. Merci de me tenir informé.,NORMAL
+Ajouter un raccourci sur le bureau,À prévoir pour le mois prochain si possible. J'ai redémarré mais rien ne change.,LOW
+Outlook très lent,Je peux continuer à travailler mais c'est gênant. Plusieurs collègues du service comptabilité sont concernés.,NORMAL
+Licence expirée sur l'ERP,Le problème touche toute l'équipe support. Le service direction ne peut plus imprimer. Je suis au bureau 315.,HIGH
+Suggestion d'amélioration pour le CRM,Ce serait plus confortable pour travailler. Juste une petite remarque. Je suis au bureau 356.,LOW
+Connexion Wi-Fi coupée dans le service,Le service commercial ne peut plus imprimer. C'est bloquant pour la clôture de demain. Merci d'avance.,HIGH
+Question sur le CRM,Aucun impact sur mon travail. Aucun impact sur mon travail. Mon numéro de poste est le 130.,LOW
+Problème de synchronisation du calendrier,Je peux continuer à travailler mais c'est gênant. Cela arrive de temps en temps depuis ce matin. Mon numéro de poste est le 153.,NORMAL
+Logiciel à installer,Le problème ne concerne que mon poste. Le message d'erreur apparaît au démarrage. Mon numéro de poste est le 135.,NORMAL
+VPN ne fonctionne plus,Le problème touche toute l'équipe RH. Cela arrive de temps en temps depuis hier.,NORMAL
+Rançongiciel détecté,Toute l'équipe RH est bloquée depuis une heure. Toutes les données de la journée semblent perdues. Mon numéro de poste est le 202.,CRITICAL
+Licence expirée sur la paie,Je ne peux plus travailler à distance. C'est bloquant pour la clôture de demain. Voir la capture jointe.,HIGH
+Connexion Wi-Fi coupée dans le service,Je ne peux plus travailler à distance. Plusieurs collègues du service logistique sont concernés. Merci de me tenir informé.,HIGH
+Connexion Wi-Fi coupée dans le service,Plusieurs collègues du service logistique sont concernés. Je ne peux plus travailler à distance. Je suis au bureau 138.,HIGH
+Commandes bloquées dans le CRM,Le service direction ne peut plus imprimer. Le service commercial ne peut plus imprimer. Mon numéro de poste est le 265.,HIGH
+Ordinateur lent au démarrage,J'ai redémarré mais rien ne change. Cela arrive de temps en temps depuis ce matin.,NORMAL
+Erreur sur l'ERP,C'est bloquant pour la clôture de demain. Le message d'erreur apparaît au démarrage. Mon numéro de poste est le 376.,HIGH
+Licence expirée sur la comptabilité,Je ne peux plus travailler à distance. Le service commercial ne peut plus imprimer.,HIGH
+Demande de formation sur l'ERP,Aucun impact sur mon travail. À prévoir pour le mois prochain si possible. Merci de me tenir informé.,LOW
+Demande de formation sur l'intranet,À prévoir pour le mois prochain si possible. Le message d'erreur apparaît au démarrage. Voir la capture jointe.,LOW
+Question sur le site client,À prévoir pour le mois prochain si possible. Le message d'erreur apparaît au démarrage. Merci de me tenir informé.,LOW
+VPN ne fonctionne plus,Plusieurs collègues du service support sont concernés. Je ne peux plus travailler à distance. Merci d'avance.,CRITICAL
+Ajouter un raccourci sur le bureau,Ce n'est pas urgent. Juste une petite remarque. Merci d'avance.,LOW
+Demande de second écran,Juste une petite remarque. Aucun impact sur mon travail. Je suis au bureau 179.,LOW
+Commandes bloquées dans la comptabilité,Le service comptabilité ne peut plus imprimer. C'est bloquant pour la clôture de demain. Je suis au bureau 105.,HIGH
+Problème d'affichage sur le CRM,Un collègue m'a dépanné en attendant. Je peux continuer à travailler mais c'est gênant. Mon numéro de poste est le 170.,NORMAL
+Problème d'affichage sur la comptabilité,J'ai redémarré mais rien ne change. Le message d'erreur apparaît au démarrage. Je suis au bureau 365.,NORMAL
+Impossible d'envoyer des mails,Le problème touche toute l'équipe commercial. Je ne peux plus travailler à distance.,HIGH
+Licence expirée sur le site client,C'est bloquant pour la clôture de demain. Le problème touche toute l'équipe comptabilité. Voir la capture jointe.,HIGH
+Demande de second écran,Juste une petite remarque. À prévoir pour le mois prochain si possible. Voir la capture jointe.,LOW
+Webcam non détectée,J'ai redémarré mais rien ne change. Le problème touche toute l'équipe direction.,NORMAL
+Rançongiciel détecté,Des fichiers ont été chiffrés sur plusieurs postes. Toutes les données de la journée semblent perdues. Mon numéro de poste est le 296.,CRITICAL
+Ordinateur lent au démarrage,Un collègue m'a dépanné en attendant. J'ai redémarré mais rien ne change. Je suis au bureau 145.,NORMAL
+Erreur sur la messagerie,Plusieurs collègues du service comptabilité sont concernés. Le problème touche toute l'équipe logistique. Je suis au bureau 161.,HIGH
+Mot de passe expiré,Le message d'erreur apparaît au démarrage. Le problème touche toute l'équipe comptabilité. Merci de me tenir informé.,NORMAL
+Mot de passe expiré,Le message d'erreur apparaît au démarrage. À prévoir pour le mois prochain si possible. Mon numéro de poste est le 189.,NORMAL
+Suggestion d'amélioration pour l'ERP,Aucun impact sur mon travail. Aucun impact sur mon travail. Merci de me tenir informé.,LOW
+Question sur l'intranet,Ce n'est pas urgent. Le message d'erreur apparaît au démarrage. Je suis au bureau 343.,LOW
+Ordinateur lent au démarrage,Le message d'erreur apparaît au démarrage. Le problème ne concerne que mon poste. Merci de me tenir informé.,NORMAL
+Mise à jour Windows en échec,Cela arrive de temps en temps depuis deux jours. Le problème touche toute l'équipe commercial. Voir la capture jointe.,NORMAL
+Problème de synchronisation du calendrier,J'ai redémarré mais rien ne change. À prévoir pour le mois prochain si possible. Merci de me tenir informé.,NORMAL
+Mise à jour Windows en échec,Je peux continuer à travailler mais c'est gênant. Le problème ne concerne que mon poste.,NORMAL
+Mise à jour Windows en échec,Le message d'erreur apparaît au démarrage. J'ai redémarré mais rien ne change. Je suis au bureau 426.,NORMAL
+Logiciel à installer,Un collègue m'a dépanné en attendant. J'ai redémarré mais rien ne change. Voir la capture jointe.,NORMAL
+Changer le fond d'écran,Juste une petite remarque. Ce serait plus confortable pour travailler. Merci de me tenir informé.,LOW
+Logiciel à installer,Le message d'erreur apparaît au démarrage. Un collègue m'a dépanné en attendant. Je suis au bureau 113.,NORMAL
+Faute d'orthographe sur l'intranet,Aucun impact sur mon travail. Cela arrive de temps en temps depuis ce matin.,LOW
+Outlook très lent,Un collègue m'a dépanné en attendant. J'ai redémarré mais rien ne change. Merci de me tenir informé.,NORMAL
+Mise à jour Windows en échec,Je peux continuer à travailler mais c'est gênant. Plusieurs collègues du service support sont concernés. Je suis au bureau 368.,NORMAL
+Mise à jour Windows en échec,Un collègue m'a dépanné en attendant. Le service commercial ne peut plus imprimer. Mon numéro de poste est le 238.,LOW
+Outlook très lent,Un collègue m'a dépanné en attendant. Cela arrive de temps en temps depuis hier. Je suis au bureau 233.,NORMAL
+Ajouter un raccourci sur le bureau,Quand vous aurez le temps. Le message d'erreur apparaît au démarrage. Merci de me tenir informé.,NORMAL
+Ordinateur lent au démarrage,Cela arrive de temps en temps depuis lundi. Nous ne pouvons plus valider les commandes depuis une heure. Merci de me tenir informé.,NORMAL
+Connexion Wi-Fi coupée dans le service,C'est bloquant pour la clôture de demain. Le message d'erreur apparaît au démarrage. Mon numéro de poste est le 230.,HIGH
+Suggestion d'amélioration pour la comptabilité,Ce n'est pas urgent. À prévoir pour le mois prochain si possible. Merci d'avance.,LOW
+Imprimante du service en panne,C'est bloquant pour la clôture de demain. Aucun utilisateur ne peut se connecter à la comptabilité. Merci d'avance.,HIGH
+Erreur sur la messagerie,Le service commercial ne peut plus imprimer. Toute l'équipe comptabilité est bloquée depuis deux jours. Mon numéro de poste est le 377.,HIGH
+Site client hors service,Les clients ne peuvent plus passer commande. Toutes les données de la journée semblent perdues. Merci d'avance.,CRITICAL
+Impossible d'envoyer des mails,Le problème touche toute l'équipe commercial. Le problème touche toute l'équipe commercial.,HIGH
+Webcam non détectée,Un collègue m'a dépanné en attendant. Un collègue m'a dépanné en attendant.,NORMAL
+VPN ne fonctionne plus,Le service support ne peut plus imprimer. Le service commercial ne peut plus imprimer. Merci de me tenir informé.,HIGH
+Question sur l'ERP,Aucun impact sur mon travail. Ce n'est pas urgent.,LOW
+Mot de passe expiré,Cela arrive de temps en temps depuis ce matin. Le problème ne concerne que mon poste. Voir la capture jointe.,NORMAL
+Commandes bloquées dans la paie,Je ne peux plus travailler à distance. C'est bloquant pour la clôture de demain.,HIGH
+Demande de nouveau clavier,Aucun impact sur mon travail. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,LOW
+Problème d'affichage sur l'intranet,Le problème ne concerne que mon poste. J'ai redémarré mais rien ne change. Merci de me tenir informé.,NORMAL
+l'intranet complètement arrêté,Toute l'équipe logistique est bloquée depuis lundi. Le problème touche toute l'équipe comptabilité. Merci d'avance.,CRITICAL
+Demande de second écran,À prévoir pour le mois prochain si possible. Juste une petite remarque. Je suis au bureau 443.,LOW
+Problème d'affichage sur la messagerie,Je peux continuer à travailler mais c'est gênant. Je peux continuer à travailler mais c'est gênant. Voir la capture jointe.,NORMAL
+Problème d'affichage sur la paie,Le problème ne concerne que mon poste. Je peux continuer à travailler mais c'est gênant. Voir la capture jointe.,NORMAL
+Mot de passe expiré,Le problème ne concerne que mon poste. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,NORMAL
+Webcam non détectée,Un collègue m'a dépanné en attendant. Nous ne pouvons plus valider les commandes depuis une heure. Merci de me tenir informé.,NORMAL
+Mise à jour Windows en échec,Cela arrive de temps en temps depuis lundi. Cela arrive de temps en temps depuis une heure. Merci de me tenir informé.,NORMAL
+Problème d'affichage sur la paie,Le problème ne concerne que mon poste. Le problème ne concerne que mon poste. Je suis au bureau 170.,NORMAL
+Problème d'affichage sur le logiciel RH,J'ai redémarré mais rien ne change. Un collègue m'a dépanné en attendant.,NORMAL
+Suggestion d'amélioration pour le CRM,Ce serait plus confortable pour travailler. Un collègue m'a dépanné en attendant. Voir la capture jointe.,LOW
+Problème de synchronisation du calendrier,Je peux continuer à travailler mais c'est gênant. Cela arrive de temps en temps depuis lundi. Merci de me tenir informé.,NORMAL
+Changer le fond d'écran,Ce serait plus confortable pour travailler. Ce serait plus confortable pour travailler. Voir la capture jointe.,LOW
+Changer le fond d'écran,À prévoir pour le mois prochain si possible. Ce n'est pas urgent. Voir la capture jointe.,LOW
+Webcam non détectée,J'ai redémarré mais rien ne change. J'ai redémarré mais rien ne change. Voir la capture jointe.,NORMAL
+Outlook très lent,Un collègue m'a dépanné en attendant. Nous ne pouvons plus valider les commandes depuis hier. Voir la capture jointe.,NORMAL
+Licence expirée sur la comptabilité,Le service RH ne peut plus imprimer. Je ne peux plus travailler à distance. Je suis au bureau 295.,HIGH
+Ajouter un raccourci sur le bureau,Juste une petite remarque. Cela arrive de temps en temps depuis une heure. Merci d'avance.,NORMAL
+Imprimante qui bourre,J'ai redémarré mais rien ne change. Cela arrive de temps en temps depuis ce matin. Merci d'avance.,LOW
+Connexion Wi-Fi coupée dans le service,Le problème touche toute l'équipe RH. Je ne peux plus travailler à distance. Merci de me tenir informé.,HIGH
+Problème de synchronisation du calendrier,Le message d'erreur apparaît au démarrage. J'ai redémarré mais rien ne change. Je suis au bureau 260.,NORMAL
+Demande de nouveau clavier,À prévoir pour le mois prochain si possible. Le problème ne concerne que mon poste. Mon numéro de poste est le 396.,NORMAL
+Webcam non détectée,Cela arrive de temps en temps depuis hier. Plusieurs collègues du service direction sont concernés. Mon numéro de poste est le 260.,NORMAL
+Mise à jour Windows en échec,Cela arrive de temps en temps depuis deux jours. Ce serait plus confortable pour travailler. Je suis au bureau 208.,NORMAL
+Demande de formation sur l'ERP,Ce n'est pas urgent. Un collègue m'a dépanné en attendant. Merci d'avance.,LOW
+Erreur sur le CRM,Plusieurs collègues du service logistique sont concernés. Je ne peux plus travailler à distance.,HIGH
+Commandes bloquées dans la messagerie,Le service RH ne peut plus imprimer. C'est bloquant pour la clôture de demain. Je suis au bureau 321.,HIGH
+Question sur l'ERP,Ce n'est pas urgent. J'ai redémarré mais rien ne change. Mon numéro de poste est le 298.,LOW
+Webcam non détectée,Le problème ne concerne que mon poste. Le message d'erreur apparaît au démarrage. Voir la capture jointe.,NORMAL
+Demande de nouveau clavier,Aucun impact sur mon travail. Ce n'est pas urgent. Mon numéro de poste est le 108.,LOW
+Demande de nouveau clavier,Quand vous aurez le temps. Cela arrive de temps en temps depuis hier. Merci de me tenir informé.,LOW
+Licence expirée sur la paie,Plusieurs collègues du service commercial sont concernés. Toute l'équipe commercial est bloquée depuis ce matin.,HIGH
+Faute d'orthographe sur l'intranet,À prévoir pour le mois prochain si possible. Ce serait plus confortable pour travailler. Merci de me tenir informé.,LOW
+VPN ne fonctionne plus,Je ne peux plus travailler à distance. Le problème touche toute l'équipe support. Merci d'avance.,HIGH
+Rançongiciel détecté,Des fichiers ont été chiffrés sur plusieurs postes. Toute l'équipe commercial est bloquée depuis lundi. Merci de me tenir informé.,CRITICAL
+Demande de nouveau clavier,Quand vous aurez le temps. Le message d'erreur apparaît au démarrage. Voir la capture jointe.,LOW
+Problème de synchronisation du calendrier,J'ai redémarré mais rien ne change. Cela arrive de temps en temps depuis une heure. Mon numéro de poste est le 366.,NORMAL
+Demande de second écran,Ce n'est pas urgent. Cela arrive de temps en temps depuis ce matin. Merci de me tenir informé.,LOW
+Webcam non détectée,Je peux continuer à travailler mais c'est gênant. Je peux continuer à travailler mais c'est gênant. Merci de me tenir informé.,NORMAL
+Demande de formation sur l'intranet,Juste une petite remarque. Aucun impact sur mon travail. Voir la capture jointe.,NORMAL
+Outlook très lent,Un collègue m'a dépanné en attendant. Le message d'erreur apparaît au démarrage. Voir la capture jointe.,HIGH
+Suggestion d'amélioration pour la messagerie,Quand vous aurez le temps. À prévoir pour le mois prochain si possible. Voir la capture jointe.,LOW
+Perte de données sur le serveur,Plus personne ne peut travailler. Toute l'équipe support est bloquée depuis hier. Voir la capture jointe.,CRITICAL
+Outlook très lent,Je peux continuer à travailler mais c'est gênant. À prévoir pour le mois prochain si possible. Voir la capture jointe.,NORMAL
+Plus aucun accès à la comptabilité,Toutes les données de la journée semblent perdues. Des fichiers ont été chiffrés sur plusieurs postes.,CRITICAL
+Erreur sur la comptabilité,Le problème touche toute l'équipe commercial. Je ne peux plus travailler à distance.,HIGH
+Imprimante qui bourre,Le message d'erreur apparaît au démarrage. Je peux continuer à travailler mais c'est gênant. Mon numéro de poste est le 261.,NORMAL
+Licence expirée sur la comptabilité,C'est bloquant pour la clôture de demain. Le problème ne concerne que mon poste.,HIGH
+Problème d'affichage sur la messagerie,Le problème ne concerne que mon poste. Plusieurs collègues du service support sont concernés. Je suis au bureau 166.,NORMAL
+Base de données inaccessible,Aucun utilisateur ne peut se connecter à la comptabilité. Des fichiers ont été chiffrés sur plusieurs postes.,CRITICAL
+Accès refusé au dossier partagé,Le service comptabilité ne peut plus imprimer. Le service logistique ne peut plus imprimer. Mon numéro de poste est le 132.,HIGH
+Outlook très lent,Un collègue m'a dépanné en attendant. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,NORMAL
+Demande de nouveau clavier,Ce n'est pas urgent. Quand vous aurez le temps. Merci d'avance.,LOW
+Question sur la comptabilité,À prévoir pour le mois prochain si possible. Ce serait plus confortable pour travailler. Mon numéro de poste est le 435.,LOW
+Outlook très lent,Cela arrive de temps en temps depuis lundi. J'ai redémarré mais rien ne change.,NORMAL
+Rançongiciel détecté,Toute l'équipe logistique est bloquée depuis lundi. Toutes les données de la journée semblent perdues. Je suis au bureau 177.,CRITICAL
+Perte de données sur le serveur,Des fichiers ont été chiffrés sur plusieurs postes. Le service comptabilité ne peut plus imprimer.,CRITICAL
+Suggestion d'amélioration pour l'ERP,À prévoir pour le mois prochain si possible. À prévoir pour le mois prochain si possible. Merci de me tenir informé.,LOW
+Changer le fond d'écran,Ce serait plus confortable pour travailler. Ce n'est pas urgent. Merci de me tenir informé.,LOW
+Demande de nouveau clavier,Ce n'est pas urgent. Quand vous aurez le temps. Merci de me tenir informé.,NORMAL
+Changer le fond d'écran,Aucun impact sur mon travail. Quand vous aurez le temps. Voir la capture jointe.,LOW
+Demande de nouveau clavier,À prévoir pour le mois prochain si possible. Le problème ne concerne que mon poste. Merci d'avance.,LOW
+VPN ne fonctionne plus,Le service support ne peut plus imprimer. Toute l'équipe logistique est bloquée depuis une heure.,HIGH
+Licence expirée sur la messagerie,Plusieurs collègues du service commercial sont concernés. Plusieurs collègues du service comptabilité sont concernés. Je suis au bureau 141.,HIGH
+Plus aucun accès à le logiciel RH,Plus personne ne peut travailler. Le service RH ne peut plus imprimer. Je suis au bureau 212.,HIGH
+Problème d'affichage sur l'ERP,Le message d'erreur apparaît au démarrage. Un collègue m'a dépanné en attendant. Voir la capture jointe.,NORMAL
+Ajouter un raccourci sur le bureau,À prévoir pour le mois prochain si possible. Ce n'est pas urgent. Merci d'avance.,LOW
+Problème de synchronisation du calendrier,Je peux continuer à travailler mais c'est gênant. Le problème ne concerne que mon poste. Voir la capture jointe.,NORMAL
+Changer le fond d'écran,À prévoir pour le mois prochain si possible. Juste une petite remarque. Merci de me tenir informé.,LOW
+Logiciel à installer,Un collègue m'a dépanné en attendant. C'est bloquant pour la clôture de demain. Merci d'avance.,NORMAL
+Ordinateur lent au démarrage,Le problème ne concerne que mon poste. Je peux continuer à travailler mais c'est gênant. Mon numéro de poste est le 181.,NORMAL
+Faute d'orthographe sur l'intranet,À prévoir pour le mois prochain si possible. Ce serait plus confortable pour travailler. Mon numéro de poste est le 119.,LOW
+Base de données inaccessible,Des fichiers ont été chiffrés sur plusieurs postes. Je ne peux plus travailler à distance. Voir la capture jointe.,HIGH
+Imprimante qui bourre,Le problème ne concerne que mon poste. Un collègue m'a dépanné en attendant. Voir la capture jointe.,NORMAL
+Webcam non détectée,J'ai redémarré mais rien ne change. Quand vous aurez le temps. Merci d'avance.,NORMAL
+Question sur le CRM,Juste une petite remarque. Juste une petite remarque. Merci de me tenir informé.,LOW
+Problème d'affichage sur l'intranet,Cela arrive de temps en temps depuis deux jours. Le message d'erreur apparaît au démarrage. Mon numéro de poste est le 256.,NORMAL
+Ajouter un raccourci sur le bureau,Aucun impact sur mon travail. Le message d'erreur apparaît au démarrage. Mon numéro de poste est le 347.,LOW
+Demande de formation sur le site client,À prévoir pour le mois prochain si possible. Ce serait plus confortable pour travailler. Je suis au bureau 277.,LOW
+Suggestion d'amélioration pour la comptabilité,Aucun impact sur mon travail. Quand vous aurez le temps. Je suis au bureau 439.,LOW
+Logiciel à installer,Cela arrive de temps en temps depuis ce matin. Cela arrive de temps en temps depuis une heure. Je suis au bureau 207.,NORMAL
+Outlook très lent,Le message d'erreur apparaît au démarrage. J'ai redémarré mais rien ne change. Merci de me tenir informé.,NORMAL
+Accès refusé au dossier partagé,Je ne peux plus travailler à distance. Plus personne ne peut travailler.,HIGH
+Rançongiciel détecté,Des fichiers ont été chiffrés sur plusieurs postes. Toute l'équipe commercial est bloquée depuis deux jours. Voir la capture jointe.,CRITICAL
+Imprimante qui bourre,Le problème ne concerne que mon poste. Le message d'erreur apparaît au démarrage. Merci de me tenir informé.,NORMAL
+Demande de nouveau clavier,Aucun impact sur mon travail. Aucun impact sur mon travail. Je suis au bureau 137.,NORMAL
+Problème d'affichage sur la messagerie,Le problème ne concerne que mon poste. Le message d'erreur apparaît au démarrage. Je suis au bureau 299.,NORMAL
+Licence expirée sur le site client,Le service comptabilité ne peut plus imprimer. Le service comptabilité ne peut plus imprimer. Voir la capture jointe.,HIGH
+Faute d'orthographe sur l'intranet,Ce serait plus confortable pour travailler. À prévoir pour le mois prochain si possible. Merci de me tenir informé.,LOW
+Problème de synchronisation du calendrier,Je peux continuer à travailler mais c'est gênant. J'ai redémarré mais rien ne change. Je suis au bureau 142.,NORMAL
+Commandes bloquées dans le site client,C'est bloquant pour la clôture de demain. C'est bloquant pour la clôture de demain.,HIGH
+Site client hors service,Les clients ne peuvent plus passer commande. Toutes les données de la journée semblent perdues. Merci d'avance.,CRITICAL
+Serveur de production en panne,Des fichiers ont été chiffrés sur plusieurs postes. Je ne peux plus travailler à distance. Mon numéro de poste est le 184.,CRITICAL
+Ajouter un raccourci sur le bureau,Juste une petite remarque. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,LOW
+Imprimante qui bourre,J'ai redémarré mais rien ne change. À prévoir pour le mois prochain si possible.,NORMAL
+Serveur de production en panne,Aucun utilisateur ne peut se connecter à le CRM. Les clients ne peuvent plus passer commande. Voir la capture jointe.,CRITICAL
+Connexion Wi-Fi coupée dans le service,Nous ne pouvons plus valider les commandes depuis ce matin. Plusieurs collègues du service direction sont concernés. Voir la capture jointe.,HIGH
+Outlook très lent,Un collègue m'a dépanné en attendant. C'est bloquant pour la clôture de demain.,NORMAL
+Impossible d'envoyer des mails,Nous ne pouvons plus valider les commandes depuis deux jours. Je peux continuer à travailler mais c'est gênant. Je suis au bureau 352.,HIGH
+Webcam non détectée,Le message d'erreur apparaît au démarrage. Cela arrive de temps en temps depuis ce matin. Voir la capture jointe.,NORMAL
+Question sur la messagerie,Aucun impact sur mon travail. Le message d'erreur apparaît au démarrage. Voir la capture jointe.,LOW
+Commandes bloquées dans le CRM,Le service commercial ne peut plus imprimer. Le problème touche toute l'équipe logistique. Voir la capture jointe.,HIGH
+Serveur de production en panne,Toute l'équipe RH est bloquée depuis deux jours. Je ne peux plus travailler à distance.,CRITICAL
+VPN ne fonctionne plus,Le problème touche toute l'équipe direction. Le service support ne peut plus imprimer. Je suis au bureau 414.,HIGH
+Changer le fond d'écran,Quand vous aurez le temps. Le message d'erreur apparaît au démarrage. Merci de me tenir informé.,LOW
+Ordinateur lent au démarrage,Le problème ne concerne que mon poste. Le problème ne concerne que mon poste. Merci d'avance.,NORMAL
+Imprimante du service en panne,Le service comptabilité ne peut plus imprimer. Je ne peux plus travailler à distance. Voir la capture jointe.,HIGH
+Connexion Wi-Fi coupée dans le service,Le problème touche toute l'équipe RH. Nous ne pouvons plus valider les commandes depuis lundi. Voir la capture jointe.,HIGH
+Plus aucun accès à l'intranet,Plus personne ne peut travailler. Plus personne ne peut travailler. Merci de me tenir informé.,CRITICAL
+Demande de formation sur l'intranet,Ce serait plus confortable pour travailler. Juste une petite remarque. Mon numéro de poste est le 152.,LOW
+Suggestion d'amélioration pour le CRM,Ce n'est pas urgent. À prévoir pour le mois prochain si possible. Merci d'avance.,LOW
+Problème de synchronisation du calendrier,Le message d'erreur apparaît au démarrage. Le message d'erreur apparaît au démarrage. Voir la capture jointe.,NORMAL
+Accès refusé au dossier partagé,C'est bloquant pour la clôture de demain. Nous ne pouvons plus valider les commandes depuis deux jours. Merci de me tenir informé.,HIGH
+Imprimante qui bourre,Le message d'erreur apparaît au démarrage. Je peux continuer à travailler mais c'est gênant.,NORMAL
+Site client hors service,Plus personne ne peut travailler. Toute l'équipe support est bloquée depuis lundi.,CRITICAL
+Erreur sur le site client,Le service RH ne peut plus imprimer. Le problème touche toute l'équipe direction. Merci d'avance.,HIGH
+Mot de passe expiré,Le message d'erreur apparaît au démarrage. Cela arrive de temps en temps depuis lundi. Voir la capture jointe.,NORMAL
+Question sur le logiciel RH,Ce serait plus confortable pour travailler. Aucun impact sur mon travail. Mon numéro de poste est le 217.,LOW
+Impossible d'envoyer des mails,Le problème touche toute l'équipe direction. Plusieurs collègues du service support sont concernés. Je suis au bureau 157.,HIGH
+Imprimante du service en panne,Nous ne pouvons plus valider les commandes depuis ce matin. Aucun utilisateur ne peut se connecter à la messagerie.,HIGH
+Demande de second écran,Quand vous aurez le temps. Aucun impact sur mon travail. Merci de me tenir informé.,LOW
+Erreur sur l'ERP,C'est bloquant pour la clôture de demain. Plusieurs collègues du service commercial sont concernés. Merci d'avance.,HIGH
+Problème de synchronisation du calendrier,Un collègue m'a dépanné en attendant. Le problème ne concerne que mon poste.,NORMAL
+Problème d'affichage sur le site client,Un collègue m'a dépanné en attendant. Un collègue m'a dépanné en attendant. Merci d'avance.,NORMAL
+Panne générale du réseau,La production est arrêtée. Toute l'équipe comptabilité est bloquée depuis une heure. Merci d'avance.,CRITICAL
+Ordinateur lent au démarrage,J'ai redémarré mais rien ne change. Le message d'erreur apparaît au démarrage. Merci de me tenir informé.,NORMAL
+VPN ne fonctionne plus,Plusieurs collègues du service logistique sont concernés. Le service support ne peut plus imprimer. Merci d'avance.,HIGH
+Problème de synchronisation du calendrier,J'ai redémarré mais rien ne change. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,NORMAL
+Webcam non détectée,Un collègue m'a dépanné en attendant. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,NORMAL
+Base de données inaccessible,Toutes les données de la journée semblent perdues. Toutes les données de la journée semblent perdues. Je suis au bureau 106.,CRITICAL
+Problème d'affichage sur la comptabilité,Cela arrive de temps en temps depuis deux jours. Nous ne pouvons plus valider les commandes depuis hier. Mon numéro de poste est le 360.,NORMAL
+Impossible d'envoyer des mails,Le service logistique ne peut plus imprimer. Le problème ne concerne que mon poste. Mon numéro de poste est le 133.,HIGH
+Plus aucun accès à le CRM,La production est arrêtée. Toute l'équipe logistique est bloquée depuis ce matin. Merci d'avance.,CRITICAL
+Logiciel à installer,Un collègue m'a dépanné en attendant. Je peux continuer à travailler mais c'est gênant.,NORMAL
+Commandes bloquées dans la comptabilité,Nous ne pouvons plus valider les commandes depuis ce matin. Je ne peux plus travailler à distance.,HIGH
+Licence expirée sur l'ERP,Le problème touche toute l'équipe RH. J'ai redémarré mais rien ne change. Je suis au bureau 233.,NORMAL
+Suspicion de piratage,Les clients ne peuvent plus passer commande. Le problème touche toute l'équipe support. Voir la capture jointe.,HIGH
+Licence expirée sur l'intranet,Le problème touche toute l'équipe logistique. Toutes les données de la journée semblent perdues. Mon numéro de poste est le 244.,HIGH
+Outlook très lent,Je peux continuer à travailler mais c'est gênant. Le service logistique ne peut plus imprimer. Voir la capture jointe.,NORMAL
+Faute d'orthographe sur l'intranet,Ce serait plus confortable pour travailler. Ce n'est pas urgent. Je suis au bureau 273.,LOW
+Accès refusé au dossier partagé,Le problème touche toute l'équipe commercial. Le service commercial ne peut plus imprimer. Mon numéro de poste est le 357.,HIGH
+Impossible d'envoyer des mails,Plusieurs collègues du service RH sont concernés. Le service comptabilité ne peut plus imprimer. Merci de me tenir informé.,HIGH
+Outlook très lent,Le message d'erreur apparaît au démarrage. Cela arrive de temps en temps depuis une heure. Je suis au bureau 417.,NORMAL
+Faute d'orthographe sur l'intranet,Quand vous aurez le temps. À prévoir pour le mois prochain si possible. Merci d'avance.,LOW
+Panne générale du réseau,La production est arrêtée. Aucun utilisateur ne peut se connecter à l'intranet.,CRITICAL
+Ordinateur lent au démarrage,Le message d'erreur apparaît au démarrage. Le problème ne concerne que mon poste.,NORMAL
+Question sur la paie,Juste une petite remarque. Le problème ne concerne que mon poste. Merci de me tenir informé.,LOW
+Mise à jour Windows en échec,Je peux continuer à travailler mais c'est gênant. Le problème touche toute l'équipe direction. Merci d'avance.,NORMAL
+Erreur sur le CRM,Le problème touche toute l'équipe direction. Nous ne pouvons plus valider les commandes depuis ce matin. Mon numéro de poste est le 365.,HIGH
+Mot de passe expiré,J'ai redémarré mais rien ne change. Un collègue m'a dépanné en attendant. Mon numéro de poste est le 145.,NORMAL
+VPN ne fonctionne plus,C'est bloquant pour la clôture de demain. Plus personne ne peut travailler. Merci de me tenir informé.,HIGH
+Connexion Wi-Fi coupée dans le service,Le service commercial ne peut plus imprimer. Plusieurs collègues du service RH sont concernés. Voir la capture jointe.,HIGH
+Problème d'affichage sur le CRM,J'ai redémarré mais rien ne change. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,NORMAL
+Demande de formation sur le CRM,À prévoir pour le mois prochain si possible. Aucun impact sur mon travail. Merci de me tenir informé.,LOW
+l'ERP complètement arrêté,La production est arrêtée. Toutes les données de la journée semblent perdues. Merci de me tenir informé.,CRITICAL
+Problème d'affichage sur l'intranet,Je peux continuer à travailler mais c'est gênant. Le message d'erreur apparaît au démarrage. Je suis au bureau 371.,NORMAL
+Imprimante du service en panne,Nous ne pouvons plus valider les commandes depuis lundi. Je ne peux plus travailler à distance. Voir la capture jointe.,HIGH
+Imprimante du service en panne,Le problème touche toute l'équipe commercial. Je peux continuer à travailler mais c'est gênant. Merci d'avance.,HIGH
+VPN ne fonctionne plus,Le service commercial ne peut plus imprimer. Je ne peux plus travailler à distance. Merci de me tenir informé.,HIGH
+VPN ne fonctionne plus,Le problème touche toute l'équipe comptabilité. Plusieurs collègues du service commercial sont concernés. Je suis au bureau 170.,HIGH
+Suspicion de piratage,Toute l'équipe comptabilité est bloquée depuis deux jours. La production est arrêtée. Je suis au bureau 398.,CRITICAL
+Imprimante du service en panne,Le problème touche toute l'équipe comptabilité. C'est bloquant pour la clôture de demain. Merci de me tenir informé.,HIGH
+Mot de passe expiré,Le problème ne concerne que mon poste. Le problème ne concerne que mon poste.,NORMAL
+Ordinateur lent au démarrage,Le message d'erreur apparaît au démarrage. Le problème ne concerne que mon poste. Mon numéro de poste est le 304.,NORMAL
+Serveur de production en panne,Des fichiers ont été chiffrés sur plusieurs postes. Des fichiers ont été chiffrés sur plusieurs postes.,CRITICAL
+Serveur de production en panne,Aucun utilisateur ne peut se connecter à l'ERP. Aucun utilisateur ne peut se connecter à la comptabilité. Merci d'avance.,CRITICAL
+Rançongiciel détecté,Toute l'équipe direction est bloquée depuis une heure. La production est arrêtée. Merci de me tenir informé.,CRITICAL
+Outlook très lent,J'ai redémarré mais rien ne change. Cela arrive de temps en temps depuis deux jours. Mon numéro de poste est le 213.,NORMAL
+Logiciel à installer,Le message d'erreur apparaît au démarrage. Cela arrive de temps en temps depuis une heure. Mon numéro de poste est le 250.,NORMAL
+Outlook très lent,Je peux continuer à travailler mais c'est gênant. Le problème ne concerne que mon poste. Mon numéro de poste est le 218.,NORMAL
+Problème d'affichage sur la comptabilité,Je peux continuer à travailler mais c'est gênant. J'ai redémarré mais rien ne change. Mon numéro de poste est le 403.,NORMAL
+Demande de formation sur la messagerie,À prévoir pour le mois prochain si possible. Ce serait plus confortable pour travailler. Merci de me tenir informé.,LOW
+Demande de second écran,À prévoir pour le mois prochain si possible. Un collègue m'a dépanné en attendant. Je suis au bureau 332.,LOW
+Problème de synchronisation du calendrier,Le problème ne concerne que mon poste. Je peux continuer à travailler mais c'est gênant. Merci d'avance.,HIGH
+Imprimante qui bourre,J'ai redémarré mais rien ne change. Le problème ne concerne que mon poste. Voir la capture jointe.,NORMAL
+Connexion Wi-Fi coupée dans le service,Le problème touche toute l'équipe logistique. Je ne peux plus travailler à distance.,HIGH
+Imprimante qui bourre,Le problème ne concerne que mon poste. C'est bloquant pour la clôture de demain. Voir la capture jointe.,NORMAL
+Imprimante qui bourre,Je peux continuer à travailler mais c'est gênant. Cela arrive de temps en temps depuis hier. Merci d'avance.,NORMAL
+VPN ne fonctionne plus,Plusieurs collègues du service direction sont concernés. Plusieurs collègues du service support sont concernés. Merci de me tenir informé.,HIGH
+Demande de nouveau clavier,Ce n'est pas urgent. Cela arrive de temps en temps depuis lundi.,LOW
+Changer le fond d'écran,Quand vous aurez le temps. Quand vous aurez le temps. Merci d'avance.,LOW
+Problème d'affichage sur la messagerie,Je peux continuer à travailler mais c'est gênant. Je ne peux plus travailler à distance. Mon numéro de poste est le 337.,NORMAL
+Question sur l'intranet,Aucun impact sur mon travail. Juste une petite remarque. Merci de me tenir informé.,LOW
+Outlook très lent,J'ai redémarré mais rien ne change. Cela arrive de temps en temps depuis une heure. Mon numéro de poste est le 265.,NORMAL
+Problème d'affichage sur la paie,Le problème ne concerne que mon poste. Cela arrive de temps en temps depuis lundi. Je suis au bureau 269.,NORMAL
+Imprimante qui bourre,Le message d'erreur apparaît au démarrage. Le problème ne concerne que mon poste. Merci de me tenir informé.,NORMAL
+Licence expirée sur l'ERP,Je ne peux plus travailler à distance. Le message d'erreur apparaît au démarrage. Merci d'avance.,HIGH
+Connexion Wi-Fi coupée dans le service,Plusieurs collègues du service logistique sont concernés. Plusieurs collègues du service direction sont concernés. Merci de me tenir informé.,HIGH
+Mise à jour Windows en échec,Le problème ne concerne que mon poste. Aucun impact sur mon travail. Merci d'avance.,NORMAL
+Changer le fond d'écran,Juste une petite remarque. Quand vous aurez le temps. Voir la capture jointe.,LOW
+Faute d'orthographe sur l'intranet,Juste une petite remarque. Aucun impact sur mon travail.,LOW
+le site client complètement arrêté,Plus personne ne peut travailler. Plusieurs collègues du service support sont concernés. Mon numéro de poste est le 188.,CRITICAL
+Mise à jour Windows en échec,J'ai redémarré mais rien ne change. Le message d'erreur apparaît au démarrage. Je suis au bureau 185.,NORMAL
+Webcam non détectée,J'ai redémarré mais rien ne change. Le problème ne concerne que mon poste. Voir la capture jointe.,NORMAL
+Demande de formation sur l'intranet,Juste une petite remarque. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,LOW
+Imprimante qui bourre,Cela arrive de temps en temps depuis ce matin. Ce n'est pas urgent.,NORMAL
+Outlook très lent,Le message d'erreur apparaît au démarrage. Le problème ne concerne que mon poste. Je suis au bureau 365.,NORMAL
+Demande de second écran,Aucun impact sur mon travail. Quand vous aurez le temps. Merci de me tenir informé.,LOW
+Demande de nouveau clavier,Aucun impact sur mon travail. Ce n'est pas urgent. Mon numéro de poste est le 143.,LOW
+Demande de nouveau clavier,Ce n'est pas urgent. Quand vous aurez le temps. Mon numéro de poste est le 291.,LOW
+l'intranet complètement arrêté,Des fichiers ont été chiffrés sur plusieurs postes. Des fichiers ont été chiffrés sur plusieurs postes. Voir la capture jointe.,CRITICAL
+Imprimante du service en panne,Nous ne pouvons plus valider les commandes depuis hier. C'est bloquant pour la clôture de demain. Voir la capture jointe.,HIGH
+Problème de synchronisation du calendrier,Le problème ne concerne que mon poste. Je peux continuer à travailler mais c'est gênant. Merci de me tenir informé.,NORMAL
+Site client hors service,Des fichiers ont été chiffrés sur plusieurs postes. Des fichiers ont été chiffrés sur plusieurs postes. Voir la capture jointe.,CRITICAL
+Mot de passe expiré,Je peux continuer à travailler mais c'est gênant. Je peux continuer à travailler mais c'est gênant. Merci de me tenir informé.,NORMAL
+Serveur de production en panne,Toutes les données de la journée semblent perdues. Les clients ne peuvent plus passer commande. Je suis au bureau 116.,CRITICAL
+Site client hors service,Toutes les données de la journée semblent perdues. Aucun utilisateur ne peut se connecter à le logiciel RH. Voir la capture jointe.,CRITICAL
+Suggestion d'amélioration pour la comptabilité,Juste une petite remarque. Un collègue m'a dépanné en attendant. Merci d'avance.,LOW
+Ordinateur lent au démarrage,J'ai redémarré mais rien ne change. Le message d'erreur apparaît au démarrage. Merci d'avance.,NORMAL
+Imprimante qui bourre,Le message d'erreur apparaît au démarrage. Je peux continuer à travailler mais c'est gênant. Voir la capture jointe.,NORMAL
+Serveur de production en panne,Toute l'équipe commercial est bloquée depuis une heure. La production est arrêtée.,CRITICAL
+Ordinateur lent au démarrage,J'ai redémarré mais rien ne change. Aucun impact sur mon travail. Mon numéro de poste est le 308.,NORMAL
+Licence expirée sur le logiciel RH,Nous ne pouvons plus valider les commandes depuis une heure. J'ai redémarré mais rien ne change. Voir la capture jointe.,HIGH
+Mot de passe expiré,Cela arrive de temps en temps depuis lundi. Le message d'erreur apparaît au démarrage. Mon numéro de poste est le 439.,NORMAL
+Problème de synchronisation du calendrier,J'ai redémarré mais rien ne change. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,NORMAL
+Demande de second écran,Aucun impact sur mon travail. Ce n'est pas urgent. Merci de me tenir informé.,LOW
+Outlook très lent,Cela arrive de temps en temps depuis deux jours. J'ai redémarré mais rien ne change.,NORMAL
+Problème de synchronisation du calendrier,J'ai redémarré mais rien ne change. Cela arrive de temps en temps depuis une heure. Je suis au bureau 209.,NORMAL
+Changer le fond d'écran,À prévoir pour le mois prochain si possible. J'ai redémarré mais rien ne change. Merci de me tenir informé.,LOW
+Question sur le site client,Aucun impact sur mon travail. Le message d'erreur apparaît au démarrage. Merci d'avance.,LOW
+Question sur la paie,Ce serait plus confortable pour travailler. Je peux continuer à travailler mais c'est gênant. Merci d'avance.,LOW
+Outlook très lent,Je peux continuer à travailler mais c'est gênant. Cela arrive de temps en temps depuis lundi. Merci de me tenir informé.,NORMAL
+Demande de second écran,Aucun impact sur mon travail. À prévoir pour le mois prochain si possible. Voir la capture jointe.,NORMAL
+Mise à jour Windows en échec,J'ai redémarré mais rien ne change. Juste une petite remarque.,NORMAL
+Question sur l'ERP,Aucun impact sur mon travail. Quand vous aurez le temps.,LOW
+Logiciel à installer,Le message d'erreur apparaît au démarrage. Le message d'erreur apparaît au démarrage. Voir la capture jointe.,NORMAL
+Question sur la paie,Juste une petite remarque. Un collègue m'a dépanné en attendant. Merci d'avance.,LOW
+Connexion Wi-Fi coupée dans le service,Plusieurs collègues du service logistique sont concernés. C'est bloquant pour la clôture de demain. Merci d'avance.,HIGH
+Mise à jour Windows en échec,Cela arrive de temps en temps depuis hier. Cela arrive de temps en temps depuis ce matin.,NORMAL
+Problème de synchronisation du calendrier,J'ai redémarré mais rien ne change. Un collègue m'a dépanné en attendant. Mon numéro de poste est le 415.,NORMAL
+Suspicion de piratage,Les clients ne peuvent plus passer commande. Plusieurs collègues du service comptabilité sont concernés. Voir la capture jointe.,HIGH
+Logiciel à installer,Le problème ne concerne que mon poste. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,NORMAL
+Serveur de production en panne,La production est arrêtée. Les clients ne peuvent plus passer commande. Je suis au bureau 407.,CRITICAL
+Rançongiciel détecté,Plus personne ne peut travailler. Des fichiers ont été chiffrés sur plusieurs postes. Merci d'avance.,CRITICAL
+Licence expirée sur l'ERP,C'est bloquant pour la clôture de demain. Le problème touche toute l'équipe comptabilité. Je suis au bureau 355.,HIGH
+Connexion Wi-Fi coupée dans le service,Le service support ne peut plus imprimer. Le service RH ne peut plus imprimer. Mon numéro de poste est le 150.,HIGH
+Licence expirée sur la comptabilité,C'est bloquant pour la clôture de demain. Je ne peux plus travailler à distance.,HIGH
+Commandes bloquées dans le site client,Je ne peux plus travailler à distance. Le service direction ne peut plus imprimer. Voir la capture jointe.,HIGH
+Question sur l'intranet,Juste une petite remarque. À prévoir pour le mois prochain si possible. Merci de me tenir informé.,LOW
+Logiciel à installer,Je peux continuer à travailler mais c'est gênant. Un collègue m'a dépanné en attendant. Merci de me tenir informé.,NORMAL
+Webcam non détectée,Le problème ne concerne que mon poste. Le message d'erreur apparaît au démarrage. Je suis au bureau 391.,NORMAL
+Logiciel à installer,J'ai redémarré mais rien ne change. Le problème ne concerne que mon poste. Voir la capture jointe.,NORMAL
+Base de données inaccessible,Les clients ne peuvent plus passer commande. Toutes les données de la journée semblent perdues. Je suis au bureau 289.,CRITICAL
+Ordinateur lent au démarrage,Je peux continuer à travailler mais c'est gênant. Le message d'erreur apparaît au démarrage. Mon numéro de poste est le 216.,NORMAL
+Commandes bloquées dans le CRM,Le service commercial ne peut plus imprimer. Des fichiers ont été chiffrés sur plusieurs postes. Merci d'avance.,HIGH
+Logiciel à installer,Cela arrive de temps en temps depuis lundi. Je peux continuer à travailler mais c'est gênant. Merci de me tenir informé.,LOW
+Panne générale du réseau,Toute l'équipe comptabilité est bloquée depuis une heure. Des fichiers ont été chiffrés sur plusieurs postes.,CRITICAL
+Logiciel à installer,Je peux continuer à travailler mais c'est gênant. Ce serait plus confortable pour travailler. Je suis au bureau 134.,NORMAL
+Ordinateur lent au démarrage,Le message d'erreur apparaît au démarrage. Cela arrive de temps en temps depuis une heure.,NORMAL
+Ajouter un raccourci sur le bureau,Ce serait plus confortable pour travailler. J'ai redémarré mais rien ne change. Merci d'avance.,LOW
+Serveur de production en panne,Toute l'équipe comptabilité est bloquée depuis une heure. Toutes les données de la journée semblent perdues. Merci de me tenir informé.,CRITICAL
+Suspicion de piratage,La production est arrêtée. Nous ne pouvons plus valider les commandes depuis lundi. Voir la capture jointe.,CRITICAL
+Faute d'orthographe sur l'intranet,Quand vous aurez le temps. Juste une petite remarque. Je suis au bureau 388.,LOW
+Mot de passe expiré,Un collègue m'a dépanné en attendant. Cela arrive de temps en temps depuis une heure. Voir la capture jointe.,NORMAL
+Demande de second écran,Ce n'est pas urgent. Juste une petite remarque.,LOW
+Ajouter un raccourci sur le bureau,Juste une petite remarque. Le problème ne concerne que mon poste. Voir la capture jointe.,LOW
+Demande de formation sur le logiciel RH,Ce n'est pas urgent. Ce n'est pas urgent. Mon numéro de poste est le 417.,LOW
+Commandes bloquées dans l'ERP,Plusieurs collègues du service commercial sont concernés. Le service logistique ne peut plus imprimer.,HIGH
+Suggestion d'amélioration pour le CRM,Ce n'est pas urgent. À prévoir pour le mois prochain si possible. Merci de me tenir informé.,LOW
+Ajouter un raccourci sur le bureau,Ce n'est pas urgent. Aucun impact sur mon travail. Mon numéro de poste est le 223.,LOW
+Faute d'orthographe sur l'intranet,Juste une petite remarque. Juste une petite remarque. Je suis au bureau 177.,LOW
+Suggestion d'amélioration pour le site client,Quand vous aurez le temps. Un collègue m'a dépanné en attendant.,LOW
+Suspicion de piratage,Les clients ne peuvent plus passer commande. La production est arrêtée. Voir la capture jointe.,CRITICAL
+Question sur l'ERP,Ce n'est pas urgent. Ce n'est pas urgent. Je suis au bureau 361.,LOW
+Logiciel à installer,Un collègue m'a dépanné en attendant. Je peux continuer à travailler mais c'est gênant. Voir la capture jointe.,NORMAL
+Mot de passe expiré,Je peux continuer à travailler mais c'est gênant. Je peux continuer à travailler mais c'est gênant. Merci de me tenir informé.,NORMAL
+Problème d'affichage sur le CRM,Un collègue m'a dépanné en attendant. J'ai redémarré mais rien ne change. Merci de me tenir informé.,NORMAL
+Mot de passe expiré,Je peux continuer à travailler mais c'est gênant. Je peux continuer à travailler mais c'est gênant. Mon numéro de poste est le 162.,NORMAL
+Erreur sur la comptabilité,Plusieurs collègues du service support sont concernés. Plus personne ne peut travailler. Je suis au bureau 426.,HIGH
+Mise à jour Windows en échec,Le problème ne concerne que mon poste. Le message d'erreur apparaît au démarrage. Merci d'avance.,NORMAL
+Outlook très lent,Un collègue m'a dépanné en attendant. Un collègue m'a dépanné en attendant. Je suis au bureau 266.,NORMAL
+Ordinateur lent au démarrage,J'ai redémarré mais rien ne change. Le message d'erreur apparaît au démarrage. Mon numéro de poste est le 392.,NORMAL
+Logiciel à installer,Cela arrive de temps en temps depuis une heure. J'ai redémarré mais rien ne change. Merci d'avance.,NORMAL
+Rançongiciel détecté,Toute l'équipe commercial est bloquée depuis ce matin. Des fichiers ont été chiffrés sur plusieurs postes. Merci de me tenir informé.,CRITICAL
+Connexion Wi-Fi coupée dans le service,Plusieurs collègues du service RH sont concernés. C'est bloquant pour la clôture de demain. Mon numéro de poste est le 207.,HIGH
+Mise à jour Windows en échec,J'ai redémarré mais rien ne change. J'ai redémarré mais rien ne change. Merci de me tenir informé.,NORMAL
+Mise à jour Windows en échec,Cela arrive de temps en temps depuis lundi. J'ai redémarré mais rien ne change.,NORMAL
+Connexion Wi-Fi coupée dans le service,Le service comptabilité ne peut plus imprimer. Nous ne pouvons plus valider les commandes depuis lundi. Merci de me tenir informé.,HIGH

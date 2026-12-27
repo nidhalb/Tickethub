@@ -82,5 +82,16 @@ services:
       backend:
         condition: service_healthy
 
+  ml:
+    build: ./ml
+    environment:
+      SUGGEST_THRESHOLD: ${SUGGEST_THRESHOLD:-0.5}
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      retries: 6
+
 volumes:
   pgdata:
