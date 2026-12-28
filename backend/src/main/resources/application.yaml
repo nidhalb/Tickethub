@@ -37,3 +37,5 @@ springdoc:
     oauth:
       client-id: tickethub-front
       use-pkce-with-authorization-code-grant: true
+ml:
+  url: ${ML_URL:http://localhost:8000}

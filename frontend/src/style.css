@@ -214,3 +214,8 @@ form button {
   display: inline;
   width: auto;
 }
+
+.hint {
+  color: #555;
+  font-size: 0.9em;
+}
