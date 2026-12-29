@@ -1,0 +1,134 @@
+databases:
+  - name: tickethub-db
+    plan: free
+    region: frankfurt
+    databaseName: tickethub
+    user: tickethub
+    postgresMajorVersion: "17"
+
+envVarGroups:
+  - name: tickethub-secrets
+    envVars:
+      - key: KEYCLOAK_ADMIN_CLIENT_SECRET
+        generateValue: true
+
+services:
+  - type: web
+    name: tickethub-nb-keycloak
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./keycloak/Dockerfile
+    dockerContext: ./keycloak
+    healthCheckPath: /realms/tickethub
+    autoDeployTrigger: checksPass
+    envVars:
+      - fromGroup: tickethub-secrets
+      - key: PORT
+        value: 8080
+      - key: KC_DB_URL_HOST
+        fromDatabase:
+          name: tickethub-db
+          property: host
+      - key: KC_DB_URL_DATABASE
+        value: keycloak
+      - key: KC_DB_USERNAME
+        fromDatabase:
+          name: tickethub-db
+          property: user
+      - key: KC_DB_PASSWORD
+        fromDatabase:
+          name: tickethub-db
+          property: password
+      - key: KC_BOOTSTRAP_ADMIN_USERNAME
+        value: admin
+      - key: KC_BOOTSTRAP_ADMIN_PASSWORD
+        generateValue: true
+
+  - type: web
+    name: tickethub-nb-backend
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /actuator/health
+    autoDeployTrigger: checksPass
+    envVars:
+      - fromGroup: tickethub-secrets
+      - key: PORT
+        value: 8081
+      - key: DB_HOST
+        fromDatabase:
+          name: tickethub-db
+          property: host
+      - key: DB_PORT
+        fromDatabase:
+          name: tickethub-db
+          property: port
+      - key: DB_NAME
+        fromDatabase:
+          name: tickethub-db
+          property: database
+      - key: POSTGRES_USER
+        fromDatabase:
+          name: tickethub-db
+          property: user
+      - key: POSTGRES_PASSWORD
+        fromDatabase:
+          name: tickethub-db
+          property: password
+      - key: KEYCLOAK_SERVER_URL
+        fromService:
+          type: web
+          name: tickethub-nb-keycloak
+          envVarKey: RENDER_EXTERNAL_URL
+      - key: KEYCLOAK_PUBLIC_URL
+        fromService:
+          type: web
+          name: tickethub-nb-keycloak
+          envVarKey: RENDER_EXTERNAL_URL
+      - key: ML_URL
+        fromService:
+          type: web
+          name: tickethub-nb-ml
+          envVarKey: RENDER_EXTERNAL_URL
+
+  - type: web
+    name: tickethub-nb-ml
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./ml/Dockerfile
+    dockerContext: ./ml
+    healthCheckPath: /health
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: PORT
+        value: 8000
+
+  - type: web
+    name: tickethub-nb
+    runtime: static
+    buildCommand: cd frontend && npm ci && npm run build
+    staticPublishPath: ./frontend/dist
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: VITE_KEYCLOAK_URL
+        fromService:
+          type: web
+          name: tickethub-nb-keycloak
+          envVarKey: RENDER_EXTERNAL_URL
+      - key: VITE_KEYCLOAK_REALM
+        value: tickethub
+      - key: VITE_KEYCLOAK_CLIENT
+        value: tickethub-front
+    routes:
+      - type: rewrite
+        source: /api/*
+        destination: https://tickethub-nb-backend.onrender.com/api/*
+      - type: rewrite
+        source: /*
+        destination: /index.html
